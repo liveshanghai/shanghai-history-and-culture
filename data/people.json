@@ -1,0 +1,37 @@
+[
+  {
+    "id": "lu-yanshao",
+    "name_zh": "陆俨少",
+    "name_en": "Lu Yanshao",
+    "type": "艺术家",
+    "note": "中国画家，上海地区艺术文化相关人物。具体生平与作品信息需在正式条目中补充权威来源。"
+  },
+  {
+    "id": "chen-yun",
+    "name_zh": "陈云",
+    "name_en": "Chen Yun",
+    "type": "历史人物",
+    "note": "与上海青浦地区相关的历史人物。具体生平、故居与纪念设施信息需在正式条目中补充权威来源。"
+  },
+  {
+    "id": "meng-xiancheng",
+    "name_zh": "孟宪承",
+    "name_en": "Meng Xiancheng",
+    "type": "教育家",
+    "note": "1951年11月30日经中央教育部任命为华东教育部部长，并兼任华东师范大学校长；任职依据见华东师范大学官网校史沿革（src-ecnu-official-history）。生卒年与完整生平待权威档案补证。"
+  },
+  {
+    "id": "sun-taolin",
+    "name_zh": "孙陶林",
+    "name_en": "Sun Taolin",
+    "type": "教育行政人员",
+    "note": "1951年11月30日与廖世承同被任命为华东师范大学副校长；任职依据见华东师范大学官网校史沿革（src-ecnu-official-history）。生平细节待权威档案补证。"
+  },
+  {
+    "id": "liao-shicheng",
+    "name_zh": "廖世承",
+    "name_en": "Liao Shicheng",
+    "type": "教育家",
+    "note": "1951年11月30日与孙陶林同被任命为华东师范大学副校长；任职依据见华东师范大学官网校史沿革（src-ecnu-official-history）。生卒年与完整生平待权威档案补证。"
+  }
+]

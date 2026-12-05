@@ -1,0 +1,252 @@
+[
+  {
+    "id": "guyi-garden",
+    "name_zh": "古猗园",
+    "name_en": "Gu Yi Garden",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林、竹文化与公共参观空间",
+    "historical_names": []
+  },
+  {
+    "id": "nanxiang-temple-brick-pagodas",
+    "name_zh": "南翔寺砖塔",
+    "name_en": "Nanxiang Temple Brick Pagodas",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史砖塔与南翔寺山门遗址相邻",
+    "historical_names": []
+  },
+  {
+    "id": "qiuxia-garden",
+    "name_zh": "秋霞圃",
+    "name_en": "Qiuxia Garden",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "明代园林遗存与古城文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "huilongtan-park",
+    "name_zh": "汇龙潭公园",
+    "name_en": "Huilongtan Park",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林、城市公园与社区休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-wisteria-garden",
+    "name_zh": "嘉定紫藤园",
+    "name_en": "Jiading Wisteria Garden",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以紫藤观赏和地方文化为特色的园林",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-moat-trail",
+    "name_zh": "嘉定环城河步道",
+    "name_en": "Jiading City Moat Trail",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿古城护城河设置的环城公共步道",
+    "historical_names": []
+  },
+  {
+    "id": "lu-yanshao-art-museum",
+    "name_zh": "陆俨少艺术院",
+    "name_en": "Lu Yanshao Art Museum",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "书画艺术展示、研究与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-bamboo-carving-museum",
+    "name_zh": "嘉定竹刻博物馆",
+    "name_en": "Jiading Bamboo Carving Museum",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "嘉定竹刻收藏、展示与传承空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-poly-grand-theatre",
+    "name_zh": "上海保利大剧院",
+    "name_en": "Shanghai Poly Grand Theatre",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "表演艺术与嘉定新城公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-circuit",
+    "name_zh": "上海国际赛车场",
+    "name_en": "Shanghai International Circuit",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "赛车赛事、汽车文化与大型活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiabei-country-park",
+    "name_zh": "嘉北郊野公园",
+    "name_en": "Jiabei Country Park",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "郊野森林、水系与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "malu-grape-theme-park",
+    "name_zh": "马陆葡萄主题公园",
+    "name_en": "Malu Grape Theme Park",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "农业体验、葡萄种植与观光休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "huating-renjia",
+    "name_zh": "华亭人家",
+    "name_en": "Huating Renjia",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业观光、乡村风貌与休闲体验空间",
+    "historical_names": []
+  },
+  {
+    "id": "liantang-ancient-town",
+    "name_zh": "练塘古镇",
+    "name_en": "Liantang Ancient Town",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、水乡风貌与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-grand-view-garden",
+    "name_zh": "上海大观园",
+    "name_en": "Shanghai Grand View Garden",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以古典文学主题造景的园林参观空间",
+    "historical_names": []
+  },
+  {
+    "id": "qushui-garden",
+    "name_zh": "曲水园",
+    "name_en": "Qushui Garden",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林与青浦老城公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "songze-site",
+    "name_zh": "崧泽遗址",
+    "name_en": "Songze Site",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "史前文化遗址与配套考古展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "fuquanshan-site",
+    "name_zh": "福泉山遗址",
+    "name_en": "Fuquanshan Site",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "古文化遗址、考古保护与展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "qinglong-town-site",
+    "name_zh": "青龙镇遗址",
+    "name_en": "Qinglong Town Site",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "唐宋港口市镇遗址与考古研究空间",
+    "historical_names": []
+  },
+  {
+    "id": "chen-yun-former-residence-qingpu-revolutionary-history-memorial",
+    "name_zh": "陈云故居暨青浦革命历史纪念馆",
+    "name_en": "Chen Yun’s Former Residence and Qingpu Revolutionary History Memorial Hall",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人物故居、革命历史与公共纪念展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-chinese-printing-museum",
+    "name_zh": "上海中华印刷博物馆",
+    "name_en": "Shanghai Chinese Printing Museum",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "印刷工业史与印刷文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "kezhi-garden",
+    "name_zh": "课植园",
+    "name_en": "Kezhi Garden",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "江南园林与朱家角历史文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "fangsheng-bridge",
+    "name_zh": "放生桥",
+    "name_en": "Fangsheng Bridge",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史石拱桥与水乡公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "oriental-land",
+    "name_zh": "东方绿舟",
+    "name_en": "Oriental Land",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水生态、户外活动与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "taipu-river-qingpu-section",
+    "name_zh": "太浦河（青浦段）",
+    "name_en": "Taipu River, Qingpu Section",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "青浦段河道、生态与滨水公共空间",
+    "historical_names": []
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "P0": {
+    "section_landing_pages": 6,
+    "master_timelines": 1,
+    "city_overviews": 1,
+    "bilingual_stories": 30,
+    "core_places": 50,
+    "routes": 10,
+    "district_overviews": 16
+  },
+  "P1": {
+    "timeline_entries": 120,
+    "bilingual_stories": 100,
+    "places": 200,
+    "routes": 50,
+    "culture_entries": 50,
+    "guide_entries": 30,
+    "memory_entries": 30
+  },
+  "P2": {
+    "bilingual_stories": 300,
+    "places": 500,
+    "culture_entries": 150,
+    "guide_entries": 100,
+    "memory_entries": 100,
+    "historical_maps": 30
+  }
+}

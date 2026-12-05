@@ -1,0 +1,252 @@
+[
+  {
+    "id": "shanghai-theatre-arts-center",
+    "name_zh": "上海话剧艺术中心",
+    "name_en": "Shanghai Theatre Arts Centre",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "话剧创作、演出与城市公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "yuyuan-road-district",
+    "name_zh": "愚园路街区",
+    "name_en": "Yuyuan Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、社区生活与街区更新并存",
+    "historical_names": []
+  },
+  {
+    "id": "wuyi-road-district",
+    "name_zh": "武夷路街区",
+    "name_en": "Wuyi Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街区、城市更新与日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "dingxi-road-district",
+    "name_zh": "定西路街区",
+    "name_en": "Dingxi Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、餐饮与社区生活街区",
+    "historical_names": []
+  },
+  {
+    "id": "kaixuan-road-district",
+    "name_zh": "凯旋路街区",
+    "name_en": "Kaixuan Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通干道、历史街区与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "changning-road-district",
+    "name_zh": "长宁路街区",
+    "name_en": "Changning Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通、商业与苏州河沿线社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "xianxia-road-district",
+    "name_zh": "仙霞路街区",
+    "name_en": "Xianxia Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、居住与社区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "columbia-circle",
+    "name_zh": "上生·新所",
+    "name_en": "Shanghai Columbia Circle",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史建筑、文创商业与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "changning-district-library",
+    "name_zh": "长宁区图书馆",
+    "name_en": "Changning District Library",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、地方文献与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "soong-ching-ling-mausoleum",
+    "name_zh": "宋庆龄陵园",
+    "name_en": "Soong Ching-ling Mausoleum",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纪念园区与公共文化空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-dance-center",
+    "name_zh": "上海国际舞蹈中心",
+    "name_en": "Shanghai International Dance Center",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "舞蹈演出、艺术教育与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-film-art-center",
+    "name_zh": "上海影城",
+    "name_en": "Shanghai Film Art Center",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史电影院与城市文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "tianshan-park",
+    "name_zh": "天山公园",
+    "name_en": "Tianshan Park",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、生态与社区公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "north-shaanxi-road-district",
+    "name_zh": "陕西北路街区",
+    "name_en": "North Shaanxi Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史建筑、街区生活与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "weihai-road-district",
+    "name_zh": "威海路街区",
+    "name_en": "Weihai Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、历史建筑与社区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "tongren-road-district",
+    "name_zh": "铜仁路街区",
+    "name_en": "Tongren Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、商业与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "jiangning-road-district",
+    "name_zh": "江宁路街区",
+    "name_en": "Jiangning Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通、商业与社区生活街区",
+    "historical_names": []
+  },
+  {
+    "id": "changping-road-district",
+    "name_zh": "昌平路街区",
+    "name_en": "Changping Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、商业更新与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-exhibition-center",
+    "name_zh": "上海展览中心",
+    "name_en": "Shanghai Exhibition Center",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史展览建筑、展览与城市公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "mao-zedong-former-residence-shanghai",
+    "name_zh": "上海毛泽东旧居陈列馆",
+    "name_en": "Mao Zedong’s Former Residence in Shanghai",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史人物故居与纪念展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-zhangyuan",
+    "name_zh": "上海张园",
+    "name_en": "Shanghai Zhangyuan",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "石库门建筑群、历史街区与当代公共生活",
+    "historical_names": []
+  },
+  {
+    "id": "second-cpc-national-congress-site",
+    "name_zh": "中共二大会址纪念馆",
+    "name_en": "Memorial Hall of the Second National Congress of the Communist Party of China",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "革命历史纪念与公共文化空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-sculpture-park",
+    "name_zh": "静安雕塑公园",
+    "name_en": "Jing’an Sculpture Park",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、雕塑艺术与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-oil-painting-sculpture-institute-museum",
+    "name_zh": "上海油画雕塑院美术馆",
+    "name_en": "Shanghai Oil Painting and Sculpture Institute Art Museum",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "油画、雕塑展示与公共文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "majestic-theatre",
+    "name_zh": "美琪大戏院",
+    "name_en": "Majestic Theatre",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史影剧院与表演艺术空间，演出安排行前核实",
+    "historical_names": []
+  }
+]

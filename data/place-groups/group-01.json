@@ -1,0 +1,252 @@
+[
+  {
+    "id": "baxianqiao-district",
+    "name_zh": "八仙桥街区",
+    "name_en": "Baxianqiao District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "老城厢边缘、商业与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "central-tibet-road-district",
+    "name_zh": "西藏中路街区",
+    "name_en": "Central Tibet Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、商业与城市公共生活",
+    "historical_names": []
+  },
+  {
+    "id": "east-beijing-road-district",
+    "name_zh": "北京东路街区",
+    "name_en": "East Beijing Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、金融建筑与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "jiujiang-road-district",
+    "name_zh": "九江路街区",
+    "name_en": "Jiujiang Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、建筑与商业生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "hankou-road-district",
+    "name_zh": "汉口路街区",
+    "name_en": "Hankou Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、报馆旧址与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "east-yanan-road-district",
+    "name_zh": "延安东路街区",
+    "name_en": "East Yan’an Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通干道、历史建筑与街区更新并存",
+    "historical_names": []
+  },
+  {
+    "id": "sinan-road-district",
+    "name_zh": "思南路街区",
+    "name_en": "Sinan Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街区生活与城市漫步空间",
+    "historical_names": []
+  },
+  {
+    "id": "gaolan-road-district",
+    "name_zh": "皋兰路街区",
+    "name_en": "Gaolan Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅与街区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "south-maoming-road-district",
+    "name_zh": "茂名南路街区",
+    "name_en": "South Maoming Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、商业与街区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "sun-yat-sen-former-residence-memorial",
+    "name_zh": "上海孙中山故居纪念馆",
+    "name_en": "Shanghai Sun Yat-sen Former Residence Memorial",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史人物故居与纪念展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "taofeng-memorial",
+    "name_zh": "上海韬奋纪念馆",
+    "name_en": "Shanghai Taofeng Memorial",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人物纪念、出版文化与历史建筑空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "china-trade-union-secretariat-site",
+    "name_zh": "中国劳动组合书记部旧址陈列馆",
+    "name_en": "China Trade Union Secretariat Site Museum",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "工人运动历史与纪念展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "first-cpc-national-congress-site",
+    "name_zh": "中国共产党第一次全国代表大会会址纪念馆",
+    "name_en": "Memorial Hall of the First National Congress of the Communist Party of China",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "革命历史纪念与公共文化空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "wukang-mansion",
+    "name_zh": "武康大楼",
+    "name_en": "Wukang Mansion",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史公寓建筑与街角公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "gaoan-road-district",
+    "name_zh": "高安路街区",
+    "name_en": "Gao’an Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街区生活与城市漫步空间",
+    "historical_names": []
+  },
+  {
+    "id": "dongping-road-district",
+    "name_zh": "东平路街区",
+    "name_en": "Dongping Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街角花园与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "taojiang-road-district",
+    "name_zh": "桃江路街区",
+    "name_en": "Taojiang Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅与街区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "yueyang-road-district",
+    "name_zh": "岳阳路街区",
+    "name_en": "Yueyang Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史建筑、文化机构与街区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "jiashan-road-district",
+    "name_zh": "嘉善路街区",
+    "name_en": "Jiashan Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街区、商业与日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "longhua-martyrs-cemetery",
+    "name_zh": "龙华烈士陵园",
+    "name_en": "Longhua Martyrs’ Cemetery",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纪念园区、公共绿地与历史教育空间",
+    "historical_names": []
+  },
+  {
+    "id": "xujiahui-park",
+    "name_zh": "徐家汇公园",
+    "name_en": "Xujiahui Park",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、公共活动与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xuhui-district-library",
+    "name_zh": "徐汇区图书馆",
+    "name_en": "Xuhui District Library",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、地方文献与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-chinese-painting-academy",
+    "name_zh": "上海中国画院",
+    "name_en": "Shanghai Chinese Painting Academy",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "中国画创作、研究、展览与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-symphony-hall",
+    "name_zh": "上海交响乐团音乐厅",
+    "name_en": "Shanghai Symphony Hall",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "交响乐演出与城市公共文化空间，演出安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-arts-and-crafts-museum",
+    "name_zh": "上海工艺美术博物馆",
+    "name_en": "Shanghai Arts and Crafts Museum",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "传统工艺、历史建筑与公共展示空间，开放安排行前核实",
+    "historical_names": []
+  }
+]

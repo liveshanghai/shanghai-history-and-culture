@@ -1,0 +1,252 @@
+[
+  {
+    "id": "minhang-jiangchuan-road",
+    "name_zh": "江川路街区",
+    "name_en": "Jiangchuan Road District",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业记忆、居住与社区生活并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-humin-road",
+    "name_zh": "沪闵路街区",
+    "name_en": "Humin Road District",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通干道、商业与社区生活并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "qibao-temple",
+    "name_zh": "七宝教寺",
+    "name_en": "Qibao Temple",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与七宝古镇商业空间相邻",
+    "historical_names": []
+  },
+  {
+    "id": "guten-garden",
+    "name_zh": "古藤园",
+    "name_en": "Ancient Wisteria Garden",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以古紫藤和地方园林景观为特色的公共园林",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-sports-park",
+    "name_zh": "闵行体育公园",
+    "name_en": "Minhang Sports Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与城市生态休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-culture-park",
+    "name_zh": "闵行文化公园",
+    "name_en": "Minhang Culture Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市绿地、公共文化与社区休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhaojialou-ancient-town",
+    "name_zh": "召稼楼古镇",
+    "name_en": "Zhaojialou Ancient Town",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "保存传统街巷与水乡格局的历史镇区",
+    "historical_names": []
+  },
+  {
+    "id": "pujiang-country-park",
+    "name_zh": "浦江郊野公园",
+    "name_en": "Pujiang Country Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "郊野林地、水系与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "hanxiang-water-garden",
+    "name_zh": "韩湘水博园",
+    "name_en": "Hanxiang Water Garden",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以古桥、古树和水文化为主题的园林",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-jiao-tong-minhang-campus",
+    "name_zh": "上海交通大学闵行校区",
+    "name_en": "Shanghai Jiao Tong University Minhang Campus",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、校园建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "ecnu-minhang-campus",
+    "name_zh": "华东师范大学闵行校区",
+    "name_en": "East China Normal University Minhang Campus",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、校园建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "zizhu-national-hi-tech-industrial-park",
+    "name_zh": "紫竹国家高新技术产业开发区",
+    "name_en": "Zizhu National Hi-Tech Industrial Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高新技术产业、研发与城市发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "maqiao-culture-exhibition-hall",
+    "name_zh": "马桥文化展示馆",
+    "name_en": "Maqiao Culture Exhibition Hall",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "展示马桥古文化与地方史前文明的专题场馆",
+    "historical_names": []
+  },
+  {
+    "id": "songhu-war-resistance-memorial",
+    "name_zh": "淞沪抗战纪念馆",
+    "name_en": "Songhu War of Resistance Memorial Hall",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "淞沪抗战历史与城市记忆展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-liberation-memorial",
+    "name_zh": "上海解放纪念馆",
+    "name_en": "Shanghai Liberation Memorial Hall",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纪念上海解放战役的历史展馆",
+    "historical_names": []
+  },
+  {
+    "id": "linjiang-park",
+    "name_zh": "临江公园",
+    "name_en": "Linjiang Park",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨江公共绿地与历史纪念空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "wusong-battery-memorial-square",
+    "name_zh": "吴淞炮台纪念广场",
+    "name_en": "Wusong Battery Memorial Square",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨江历史纪念与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "luodian-ancient-town",
+    "name_zh": "罗店古镇",
+    "name_en": "Luodian Ancient Town",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、传统商贸与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "baoshan-temple",
+    "name_zh": "宝山寺",
+    "name_en": "Baoshan Temple",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与罗店镇社区环境相邻",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-glass-museum",
+    "name_zh": "上海玻璃博物馆",
+    "name_en": "Shanghai Museum of Glass",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "工业遗产转用的玻璃艺术与设计展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-baoshan-international-folk-art-museum",
+    "name_zh": "上海宝山国际民间艺术博览馆",
+    "name_en": "Shanghai Baoshan International Folk Art Museum",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "民间艺术、民俗文化与公共文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-university-baoshan-campus",
+    "name_zh": "上海大学宝山校区",
+    "name_en": "Shanghai University Baoshan Campus",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、校园建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "meilan-lake",
+    "name_zh": "美兰湖",
+    "name_en": "Meilan Lake",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "湖泊、生态绿地与罗店新镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "bandao-1919-creative-park",
+    "name_zh": "半岛1919文创园",
+    "name_en": "Bandao 1919 Creative Park",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "纺织工业遗产转用的文创与公共文化园区",
+    "historical_names": []
+  },
+  {
+    "id": "wusong-innovation-city",
+    "name_zh": "吴淞创新城",
+    "name_en": "Wusong Innovation City",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业区更新、科创产业与滨水城市空间",
+    "historical_names": []
+  }
+]

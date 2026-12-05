@@ -1,0 +1,22 @@
+{
+  "name": "shanghai-history-and-culture",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "CC-BY-SA-4.0",
+  "scripts": {
+    "check": "node scripts/validate-content.mjs && node scripts/validate-events.mjs && node scripts/validate-maps.mjs && node scripts/validate-rights.mjs",
+    "coverage": "node scripts/coverage-report.mjs",
+    "index": "node scripts/build-search-index.mjs",
+    "rights:check": "node scripts/validate-rights.mjs",
+    "review:queue": "node scripts/build-review-queue.mjs",
+    "citations:queue": "node scripts/build-citation-backlog.mjs",
+    "citations:test": "node scripts/test-citation-rule.mjs",
+    "review:signoff": "node scripts/signoff-content.mjs",
+    "archive:check": "node scripts/validate-archive-package.mjs",
+    "audit": "npm run check && npm run citations:test && npm run coverage && npm run index && npm run review:queue && npm run citations:queue"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}

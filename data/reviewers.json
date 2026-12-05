@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ai-editor",
+    "name": "AI 编辑（自动审校）",
+    "role": "ai",
+    "active": true,
+    "scope": "content-review",
+    "notes": "项目所有者授权：无人类审阅人，AI 起草与终审；AI 记录不冒充人类签名。"
+  }
+]

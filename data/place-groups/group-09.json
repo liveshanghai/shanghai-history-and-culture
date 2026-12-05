@@ -1,0 +1,252 @@
+[
+  {
+    "id": "huangpu-river",
+    "name_zh": "黄浦江",
+    "name_en": "Huangpu River",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "贯穿上海多个城区，连接太湖流域来水与长江口",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-river-estuary",
+    "name_zh": "长江口",
+    "name_en": "Yangtze River Estuary",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江入海区域，水道、岛屿、湿地与港口交织",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-north-branch",
+    "name_zh": "长江北支",
+    "name_en": "Yangtze River North Branch",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接长江口与江苏沿岸的重要水道，具有显著的沪苏联系",
+    "historical_names": []
+  },
+  {
+    "id": "hangzhou-bay",
+    "name_zh": "杭州湾",
+    "name_en": "Hangzhou Bay",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "上海南部的海湾水域，联系沿岸城镇、海岸生态与区域航运",
+    "historical_names": []
+  },
+  {
+    "id": "dianshan-lake-water-system",
+    "name_zh": "淀山湖水系",
+    "name_en": "Dianshan Lake Water System",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由湖荡与相连河道构成，横跨沪苏边界并连接上海西部水乡",
+    "historical_names": []
+  },
+  {
+    "id": "yuan-dang",
+    "name_zh": "元荡",
+    "name_en": "Yuan Dang Lake",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "位于沪苏交界，是长三角一体化区域内的重要跨界湖泊",
+    "historical_names": []
+  },
+  {
+    "id": "taipu-river",
+    "name_zh": "太浦河",
+    "name_en": "Taipu River",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接江苏与上海，承泄太湖流域来水并服务跨界防洪",
+    "historical_names": []
+  },
+  {
+    "id": "yuanxiejing-river",
+    "name_zh": "圆泄泾",
+    "name_en": "Yuanxiejing River",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "黄浦江上游重要源流，连接金山、松江及青浦方向的水系",
+    "historical_names": []
+  },
+  {
+    "id": "damao-gang",
+    "name_zh": "大泖港",
+    "name_en": "Damao Gang",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "黄浦江上游重要支流，流经金山与松江并承接浙北来水",
+    "historical_names": []
+  },
+  {
+    "id": "dianpu-river",
+    "name_zh": "淀浦河",
+    "name_en": "Dianpu River",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接淀山湖水系与黄浦江，贯穿青浦、松江、闵行和徐汇",
+    "historical_names": []
+  },
+  {
+    "id": "waibaidu-bridge",
+    "name_zh": "外白渡桥",
+    "name_en": "Waibaidu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨越苏州河与黄浦江交汇处，连接两岸历史街区",
+    "historical_names": []
+  },
+  {
+    "id": "zhapu-road-bridge",
+    "name_zh": "乍浦路桥",
+    "name_en": "Zhapu Road Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨苏州河的交通桥梁，连接虹口与黄浦两岸街区",
+    "historical_names": []
+  },
+  {
+    "id": "sichuan-road-bridge",
+    "name_zh": "四川路桥",
+    "name_en": "Sichuan Road Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨苏州河的交通桥梁，连接虹口与黄浦两岸街区",
+    "historical_names": []
+  },
+  {
+    "id": "zhejiang-road-bridge",
+    "name_zh": "浙江路桥",
+    "name_en": "Zhejiang Road Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨苏州河的历史桥梁，连接虹口与黄浦两岸街区",
+    "historical_names": []
+  },
+  {
+    "id": "nanpu-bridge",
+    "name_zh": "南浦大桥",
+    "name_en": "Nanpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接黄浦与浦东的跨江桥梁，承担城市快速路交通",
+    "historical_names": []
+  },
+  {
+    "id": "yangpu-bridge",
+    "name_zh": "杨浦大桥",
+    "name_en": "Yangpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接杨浦与浦东的跨江桥梁，兼具交通和城市景观功能",
+    "historical_names": []
+  },
+  {
+    "id": "lupu-bridge",
+    "name_zh": "卢浦大桥",
+    "name_en": "Lupu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接黄浦与浦东的拱桥，是中心城区重要跨江交通节点",
+    "historical_names": []
+  },
+  {
+    "id": "xupu-bridge",
+    "name_zh": "徐浦大桥",
+    "name_en": "Xupu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "上海南部跨黄浦江桥梁，连接浦西与浦东",
+    "historical_names": []
+  },
+  {
+    "id": "minpu-bridge",
+    "name_zh": "闵浦大桥",
+    "name_en": "Minpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接闵行与浦东的跨江桥梁，服务南部城区交通",
+    "historical_names": []
+  },
+  {
+    "id": "songpu-bridge",
+    "name_zh": "松浦大桥",
+    "name_en": "Songpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接闵行与浦东的早期跨江桥梁，记录上海跨江交通发展",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-yangtze-river-bridge",
+    "name_zh": "上海长江大桥",
+    "name_en": "Shanghai Yangtze River Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接浦东与崇明的跨长江大桥，承担越江交通与区域联系",
+    "historical_names": []
+  },
+  {
+    "id": "chongqi-bridge",
+    "name_zh": "崇启大桥",
+    "name_en": "Chongqi Bridge",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接崇明与江苏启东的跨长江大桥，强化沪苏联系",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-ring-expressway",
+    "name_zh": "上海绕城高速（G1503）",
+    "name_en": "Shanghai Ring Expressway (G1503)",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "环绕上海多个城区与郊区，承担跨区公路交通和物流联系",
+    "historical_names": []
+  },
+  {
+    "id": "outer-ring-expressway",
+    "name_zh": "上海外环高速（S20）",
+    "name_en": "Shanghai Outer Ring Expressway (S20)",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "贯穿中心城区外围，连接多个行政区与越江通道",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-kunming-expressway",
+    "name_zh": "沪昆高速（G60）",
+    "name_en": "Shanghai-Kunming Expressway (G60)",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "从上海向西南延伸的国家高速公路走廊，连接长三角与内陆地区",
+    "historical_names": []
+  }
+]

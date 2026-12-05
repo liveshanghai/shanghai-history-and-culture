@@ -1,0 +1,252 @@
+[
+  {
+    "id": "yangshupu-road-district",
+    "name_zh": "杨树浦路街区",
+    "name_en": "Yangshupu Road District",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业遗产、滨水更新与社区生活并存的街道",
+    "historical_names": []
+  },
+  {
+    "id": "qinhuangdao-road-wharf",
+    "name_zh": "秦皇岛路码头",
+    "name_en": "Qinhuangdao Road Wharf",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨水工业遗产、游船与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangshupu-power-plant-heritage-park",
+    "name_zh": "杨树浦电厂遗迹公园",
+    "name_en": "Yangshupu Power Plant Heritage Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "电厂工业遗存转用的滨水公园与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-fashion-center",
+    "name_zh": "上海国际时尚中心",
+    "name_en": "Shanghai International Fashion Center",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纺织工业遗产转用的时尚、商业与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "kongjiang-road-district",
+    "name_zh": "控江路街区",
+    "name_en": "Kongjiang Road District",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "住宅、商业与社区服务并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "changbai-new-village",
+    "name_zh": "长白新村",
+    "name_en": "Changbai New Village",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工人住宅、社区生活与城市居住史空间",
+    "historical_names": []
+  },
+  {
+    "id": "tongji-new-village",
+    "name_zh": "同济新村",
+    "name_en": "Tongji New Village",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高校社区、历史住宅与邻里生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-university-of-sport",
+    "name_zh": "上海体育大学",
+    "name_en": "Shanghai University of Sport",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "体育高等教育、校园文化与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "usst-historic-campus",
+    "name_zh": "上海理工大学历史校园",
+    "name_en": "Historic Campus of the University of Shanghai for Science and Technology",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "近代大学校园建筑、高等教育与社区空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "huangxing-park",
+    "name_zh": "黄兴公园",
+    "name_en": "Huangxing Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、生态景观与居民休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "gongqing-forest-park",
+    "name_zh": "共青森林公园",
+    "name_en": "Gongqing Forest Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "森林、生态与城市公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangpu-park",
+    "name_zh": "杨浦公园",
+    "name_en": "Yangpu Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公共绿地与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "fuxing-island",
+    "name_zh": "复兴岛",
+    "name_en": "Fuxing Island",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "黄浦江内陆岛屿，保留船厂遗迹并承载公共文化活动",
+    "historical_names": []
+  },
+  {
+    "id": "qiantan-area",
+    "name_zh": "前滩地区",
+    "name_en": "Qiantan Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水公共空间、商务与社区并存的当代城区",
+    "historical_names": []
+  },
+  {
+    "id": "world-expo-culture-park",
+    "name_zh": "世博文化公园",
+    "name_en": "World Expo Culture Park",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "世博片区更新形成的城市公园与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-greenhouse-garden",
+    "name_zh": "上海温室花园",
+    "name_en": "Shanghai Greenhouse Garden",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "植物展示、温室建筑与公共参观空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "lujiazui-central-green-space",
+    "name_zh": "陆家嘴中心绿地",
+    "name_en": "Lujiazui Central Green Space",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "高密度商务区中的城市公园与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "aurora-museum",
+    "name_zh": "震旦博物馆",
+    "name_en": "Aurora Museum",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "艺术收藏、展示与公共文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "chuansha-old-street",
+    "name_zh": "川沙老街",
+    "name_en": "Chuansha Old Street",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史镇区、传统建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xindong-ancient-town",
+    "name_zh": "新场古镇",
+    "name_en": "Xindong Ancient Town",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、水乡街巷与当代社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "zhaojialiao-ancient-town",
+    "name_zh": "召稼楼古镇",
+    "name_en": "Zhaojialiao Ancient Town",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "江南历史聚落与街区更新空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "gaoqiao-ancient-town",
+    "name_zh": "高桥古镇",
+    "name_en": "Gaoqiao Ancient Town, Pudong",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、传统民居与地方工艺空间",
+    "historical_names": []
+  },
+  {
+    "id": "minsheng-wharf-80000-ton-silos",
+    "name_zh": "民生码头八万吨筒仓",
+    "name_en": "80,000-Ton Grain Silos at Minsheng Wharf",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "港口仓储工业遗产与艺术展览空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shipyard-1862",
+    "name_zh": "船厂1862",
+    "name_en": "Shipyard 1862",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "造船工业遗产转用的艺术、演艺与商业空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhangjiang-ai-island",
+    "name_zh": "张江人工智能岛",
+    "name_en": "Zhangjiang AI Island",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "人工智能产业、研发办公与园区公共空间",
+    "historical_names": []
+  }
+]

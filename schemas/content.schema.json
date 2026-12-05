@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://liveshanghai.com/schemas/content.schema.json",
+  "title": "Le Shanghai Markdown content",
+  "type": "object",
+  "required": [
+    "id",
+    "translation_key",
+    "collection",
+    "title",
+    "title_en",
+    "summary",
+    "summary_en",
+    "language",
+    "status",
+    "priority",
+    "updated_at",
+    "district",
+    "era",
+    "tags",
+    "sources",
+    "rights"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "translation_key": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+    "collection": { "enum": ["stories", "history", "places", "culture", "guide", "memories"] },
+    "title": { "type": "string", "minLength": 2 },
+    "title_en": { "type": "string", "minLength": 2 },
+    "summary": { "type": "string", "minLength": 10 },
+    "summary_en": { "type": "string", "minLength": 10 },
+    "language": { "enum": ["zh", "en"] },
+    "status": { "enum": ["idea", "research", "draft", "review", "published", "archived"] },
+    "priority": { "enum": ["P0", "P1", "P2", "P3"] },
+    "published_at": { "type": ["string", "null"], "format": "date" },
+    "updated_at": { "type": "string", "format": "date" },
+    "review_after": { "type": ["string", "null"], "format": "date" },
+    "district": { "type": "string", "minLength": 1 },
+    "era": { "type": "string", "minLength": 1 },
+    "tags": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "places": { "type": "array", "items": { "type": "string" } },
+    "people": { "type": "array", "items": { "type": "string" } },
+    "organizations": { "type": "array", "items": { "type": "string" } },
+    "events": { "type": "array", "items": { "type": "string" } },
+    "sources": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "rights": {
+      "type": "object",
+      "required": ["text", "media"],
+      "properties": {
+        "text": { "type": "string", "minLength": 1 },
+        "media": { "type": "string", "minLength": 1 }
+      }
+    },
+    "featured": { "type": "boolean" },
+    "read_time": { "type": "string" },
+    "coordinates": {
+      "type": "object",
+      "required": ["lng", "lat"],
+      "properties": {
+        "lng": { "type": "number", "minimum": -180, "maximum": 180 },
+        "lat": { "type": "number", "minimum": -90, "maximum": 90 }
+      }
+    },
+    "historical_names": { "type": "array", "items": { "type": "string" } },
+    "current_status": { "type": "string" },
+    "access": { "type": "string" },
+    "verified_at": { "type": ["string", "null"], "format": "date" },
+    "claim_types": {
+      "type": "array",
+      "items": { "enum": ["fact", "interpretation", "disputed", "editorial", "legend", "memory", "contemporary"] }
+    },
+    "editorial_signoff": {
+      "type": "object",
+      "required": ["reviewer", "date"],
+      "properties": {
+        "reviewer": { "type": "string", "minLength": 1 },
+        "date": { "type": "string", "format": "date" },
+        "notes": { "type": "string" }
+      }
+    }
+  },
+  "additionalProperties": true
+}

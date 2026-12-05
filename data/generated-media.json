@@ -1,0 +1,26 @@
+[
+  {
+    "id": "media-ai-lacquer-studio",
+    "prompt": "纪实摄影风格，上海老城厢一间小型漆器修复工作室，梅雨季午后，一位中年女修复师戴手套，用细毛笔给一只木胎漆盒补漆，桌上摆着漆碟、砂纸、放大镜和软布，窗外是潮湿的弄堂砖墙，暖色侧光，克制的编辑摄影，真实质感，不出现文字",
+    "model": "seedream_5.5",
+    "generated_at": "2026-12-04",
+    "source_url": "https://aka.doubaocdn.com/s/ZYVcFPAIph",
+    "licence": "project-generated"
+  },
+  {
+    "id": "media-ai-record-listening",
+    "prompt": "1980年代上海亭子间，黄昏，一台深棕色唱机放在五斗柜上，黑胶唱片正在转，母亲坐在床边，十几岁的女儿靠在门框边听，暖色台灯，窗外是弄堂砖墙和晾衣竿，纪实摄影质感，克制的色调，不出现文字",
+    "model": "seedream_5.5",
+    "generated_at": "2026-12-04",
+    "source_url": "https://aka.doubaocdn.com/s/RlEe8Xn72D",
+    "licence": "project-generated"
+  },
+  {
+    "id": "media-ai-porcelain-studio",
+    "prompt": "纪实摄影风格，上海老楼二层的一间小型瓷器绘画工作室，年轻女画师坐在木桌前，用细毛笔在白瓷盘上画红色金鱼，桌上摆着釉上彩颜料碟、毛笔、试色瓷片和一只已画好的盘子，窗外是梧桐树和晾衣架，自然侧光，安静的编辑摄影，真实质感，不出现文字",
+    "model": "seedream_5.5",
+    "generated_at": "2026-12-04",
+    "source_url": "https://aka.doubaocdn.com/s/CDoZXuJCOI",
+    "licence": "project-generated"
+  }
+]

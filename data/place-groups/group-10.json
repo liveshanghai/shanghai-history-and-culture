@@ -1,0 +1,252 @@
+[
+  {
+    "id": "shanghai-chongqing-expressway",
+    "name_zh": "沪渝高速（G50）",
+    "name_en": "Shanghai-Chongqing Expressway (G50)",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海与长江中上游地区的国家高速公路走廊",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-nanjing-intercity-railway",
+    "name_zh": "沪宁城际铁路",
+    "name_en": "Shanghai-Nanjing Intercity Railway",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海与江苏沿线城市的城际铁路走廊，服务跨区域通勤",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-hangzhou-railway",
+    "name_zh": "沪杭铁路",
+    "name_en": "Shanghai-Hangzhou Railway",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海与杭州的传统铁路通道，构成沪浙重要交通联系",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-suzhou-huzhou-high-speed-railway",
+    "name_zh": "沪苏湖高速铁路",
+    "name_en": "Shanghai-Suzhou-Huzhou High-Speed Railway",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海、苏州与湖州的高速铁路，强化长三角西南部联系",
+    "historical_names": []
+  },
+  {
+    "id": "hongqiao-integrated-transport-hub",
+    "name_zh": "上海虹桥综合交通枢纽",
+    "name_en": "Shanghai Hongqiao Integrated Transport Hub",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "集航空、铁路、城市轨道交通和道路客运于一体的综合枢纽",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-metro-network",
+    "name_zh": "上海轨道交通网络",
+    "name_en": "Shanghai Rail Transit Network",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由多条城市轨道交通线路组成，承担跨区通勤与公共出行",
+    "historical_names": []
+  },
+  {
+    "id": "huangpu-river-ferry-routes",
+    "name_zh": "黄浦江轮渡航线",
+    "name_en": "Huangpu River Ferry Routes",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接黄浦江两岸的公共客运航线，延续城市水上交通",
+    "historical_names": []
+  },
+  {
+    "id": "jiuduansha-wetland-reserve",
+    "name_zh": "上海九段沙湿地国家级自然保护区",
+    "name_en": "Shanghai Jiuduansha Wetland National Nature Reserve",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口新生沙洲与湿地保护区，具有重要生态屏障作用",
+    "historical_names": []
+  },
+  {
+    "id": "nanhui-dongtan",
+    "name_zh": "南汇东滩",
+    "name_en": "Nanhui Dongtan",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口南岸的潮滩与湿地，兼具生态、防洪和围垦历史",
+    "historical_names": []
+  },
+  {
+    "id": "qingcaosha",
+    "name_zh": "青草沙",
+    "name_en": "Qingcaosha",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口沙洲与饮用水水源保护区，承担城市供水功能",
+    "historical_names": []
+  },
+  {
+    "id": "yangshan-islands",
+    "name_zh": "洋山列岛",
+    "name_en": "Yangshan Islands",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "杭州湾口外的岛群，与深水港建设和区域航运密切相关",
+    "historical_names": []
+  },
+  {
+    "id": "north-hangzhou-bay-wetlands",
+    "name_zh": "杭州湾北岸湿地",
+    "name_en": "North Hangzhou Bay Wetlands",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿金山与奉贤海岸分布的潮滩、湿地和防护空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-north-branch-wetlands",
+    "name_zh": "长江北支湿地",
+    "name_en": "Yangtze North Branch Wetlands",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江北支沿岸的潮滩与湿地，是沪苏交界的生态联系空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-estuary-island-group",
+    "name_zh": "长江口岛屿群",
+    "name_en": "Yangtze Estuary Island Group",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由冲积岛与沙洲组成，连接江海航道和沿岸聚落",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-country-park-network",
+    "name_zh": "上海郊野公园体系",
+    "name_en": "Shanghai Country Park Network",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "分布于多个郊区的公园网络，兼具生态、休闲与农业景观",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-greenway-network",
+    "name_zh": "上海绿道网络",
+    "name_en": "Shanghai Greenway Network",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由滨水、公园和城市绿道组成的跨区公共慢行网络",
+    "historical_names": []
+  },
+  {
+    "id": "sheshan-island",
+    "name_zh": "佘山岛",
+    "name_en": "Sheshan Island",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口外的岩岛，具有海防与航运地理意义",
+    "historical_names": []
+  },
+  {
+    "id": "g60-science-innovation-corridor",
+    "name_zh": "长三角G60科创走廊",
+    "name_en": "Yangtze River Delta G60 Science and Innovation Corridor",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿G60交通走廊布局的跨区域科技创新与产业协作带",
+    "historical_names": []
+  },
+  {
+    "id": "hongqiao-international-open-hub",
+    "name_zh": "虹桥国际开放枢纽",
+    "name_en": "Hongqiao International Open Hub",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "以虹桥为核心、联动沪苏浙多地的开放合作与综合交通区域",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-river-delta-ecological-green-demonstration-area",
+    "name_zh": "长三角生态绿色一体化发展示范区",
+    "name_en": "Yangtze River Delta Ecological Green Integration Demonstration Zone",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "涵盖上海青浦、江苏吴江与浙江嘉善的跨省域一体化区域",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-shipping-center",
+    "name_zh": "上海国际航运中心",
+    "name_en": "Shanghai International Shipping Center",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由港口、航道、航运服务和城市滨水空间构成的综合区域",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-nanjing-industrial-innovation-belt",
+    "name_zh": "沿沪宁产业创新带",
+    "name_en": "Shanghai-Nanjing Industrial Innovation Belt",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿沪宁交通走廊展开的跨省市产业协作与创新区域",
+    "historical_names": []
+  },
+  {
+    "id": "suzhou-creek-industrial-heritage-corridor",
+    "name_zh": "苏州河工业遗产带",
+    "name_en": "Suzhou Creek Industrial Heritage Belt",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "沿岸仓库、工厂与里弄遗产构成跨区工业文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "huangpu-river-industrial-heritage-corridor",
+    "name_zh": "黄浦江工业遗产走廊",
+    "name_en": "Huangpu River Industrial Heritage Corridor",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿江码头、工厂与仓库遗产连接多个城区的工业记忆",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-zhejiang-border-water-town-region",
+    "name_zh": "沪浙边界水乡历史区域",
+    "name_en": "Shanghai-Zhejiang Border Water Town Region",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "金山、奉贤与浙江北部相连的水乡聚落、河网和农耕区域",
+    "historical_names": []
+  }
+]

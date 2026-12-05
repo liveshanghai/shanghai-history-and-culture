@@ -1,0 +1,22 @@
+[
+  { "term_zh": "上海", "term_en": "Shanghai", "pinyin": "Shànghǎi", "note": "城市名；历史语境中需说明具体年代与空间范围。" },
+  { "term_zh": "上海县", "term_en": "Shanghai County", "pinyin": "Shànghǎi Xiàn", "note": "历史县级行政区，不等同于今天的上海市。" },
+  { "term_zh": "上海老城厢", "term_en": "Shanghai Old City", "pinyin": "Shànghǎi Lǎochéngxiāng", "note": "围绕历史上海县城形成的区域。" },
+  { "term_zh": "外滩", "term_en": "the Bund", "pinyin": "Wàitān", "note": "黄浦江畔的历史建筑群与公共空间。" },
+  { "term_zh": "苏州河", "term_en": "Suzhou Creek", "pinyin": "Sūzhōu Hé", "note": "上海重要水系；历史上与吴淞江等名称有关。" },
+  { "term_zh": "吴淞江", "term_en": "Wusong River", "pinyin": "Wúsōng Jiāng", "note": "历史水系名称，使用时需结合具体年代。" },
+  { "term_zh": "里弄", "term_en": "lilong", "pinyin": "lǐlòng", "note": "上海近代住宅与街区形态，可按具体类型进一步区分。" },
+  { "term_zh": "石库门", "term_en": "shikumen", "pinyin": "shíkùmén", "note": "上海里弄建筑中的典型门户与住宅形式。" },
+  { "term_zh": "海派文化", "term_en": "Shanghai-style culture", "pinyin": "Hǎipài wénhuà", "note": "近现代上海形成的文化概念，含义随研究语境变化。" },
+  { "term_zh": "上海话", "term_en": "Shanghainese", "pinyin": "Shànghǎi huà", "note": "吴语的一种方言，内部存在地区与代际差异。" },
+  { "term_zh": "租界", "term_en": "foreign concession", "pinyin": "zūjiè", "note": "近代上海特定历史制度与空间概念，不同租界需分别说明。" },
+  { "term_zh": "开埠", "term_en": "opening as a treaty port", "pinyin": "kāibù", "note": "指上海在近代条约体系下开放为通商口岸的历史过程。" },
+  { "term_zh": "码头", "term_en": "wharf", "pinyin": "mǎtóu", "note": "港口运输与城市劳动空间的重要节点。" },
+  { "term_zh": "工业遗产", "term_en": "industrial heritage", "pinyin": "gōngyè yíchǎn", "note": "工业化过程中留下的建筑、场地、设备与文化记忆。" },
+  { "term_zh": "城市更新", "term_en": "urban regeneration", "pinyin": "chéngshì gēngxīn", "note": "既有城市空间的再开发、修复与功能调整。" },
+  { "term_zh": "口述史", "term_en": "oral history", "pinyin": "kǒushù shǐ", "note": "通过访谈与录音保存的个人和群体记忆，需要授权与语境说明。" },
+  { "term_zh": "地方志", "term_en": "local gazetteer", "pinyin": "dìfāngzhì", "note": "记录地方历史、地理、人物、制度与社会的文献类型。" },
+  { "term_zh": "非遗", "term_en": "intangible cultural heritage", "pinyin": "fēiyí", "note": "口头传统、表演艺术、社会实践、仪式和手工艺等活态文化。" },
+  { "term_zh": "崇明岛", "term_en": "Chongming Island", "pinyin": "Chóngmíng Dǎo", "note": "上海重要岛屿，历史形成与生态变化密切相关。" },
+  { "term_zh": "浦东开发", "term_en": "Pudong development", "pinyin": "Pǔdōng kāifā", "note": "20 世纪末以来浦东城市建设和产业发展的历史进程。" }
+]

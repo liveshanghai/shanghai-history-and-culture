@@ -1,0 +1,252 @@
+[
+  {
+    "id": "changshou-road-putuo",
+    "name_zh": "长寿路街区（普陀段）",
+    "name_en": "Changshou Road District, Putuo",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、居住与社区生活并存的城区干道",
+    "historical_names": []
+  },
+  {
+    "id": "jiangning-road-putuo",
+    "name_zh": "江宁路街区（普陀段）",
+    "name_en": "Jiangning Road District, Putuo",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "跨苏州河连接工业遗产、交通与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "zhongshan-north-road-putuo",
+    "name_zh": "中山北路街区（普陀段）",
+    "name_en": "North Zhongshan Road District, Putuo",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通、商业与居住空间并存的城区干道",
+    "historical_names": []
+  },
+  {
+    "id": "yichuan-area",
+    "name_zh": "宜川地区",
+    "name_en": "Yichuan Area",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工人住宅、社区服务与邻里日常空间",
+    "historical_names": []
+  },
+  {
+    "id": "ganquan-road-district",
+    "name_zh": "甘泉路街区",
+    "name_en": "Ganquan Road District",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "住宅、教育与社区生活并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "changfeng-park",
+    "name_zh": "长风公园",
+    "name_en": "Changfeng Park",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、湖泊景观与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "tian-an-1000-trees",
+    "name_zh": "天安千树",
+    "name_en": "Tian An 1000 Trees",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "商业、公共空间与建筑景观复合的街区",
+    "historical_names": []
+  },
+  {
+    "id": "chuangxiang-tower",
+    "name_zh": "创享塔",
+    "name_en": "The Bridge",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "百年工业建筑转用的创意与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-mint-museum",
+    "name_zh": "上海造币博物馆",
+    "name_en": "Shanghai Mint Museum",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "造币工艺与货币文化展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "huxi-mosque",
+    "name_zh": "沪西清真寺",
+    "name_en": "Huxi Mosque",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与周边社区环境并存，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "zhenru-park",
+    "name_zh": "真如公园",
+    "name_en": "Zhenru Park",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公共绿地与社区休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "banma-suhe-park",
+    "name_zh": "半马苏河公园",
+    "name_en": "Banma Suhe Park",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "苏州河沿线串联工业记忆与生态景观的滨水公园",
+    "historical_names": []
+  },
+  {
+    "id": "sweet-love-road",
+    "name_zh": "甜爱路",
+    "name_en": "Sweet Love Road",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "邻近鲁迅公园的历史街道与城市漫步空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanyin-road-historic-district",
+    "name_zh": "山阴路历史文化风貌区",
+    "name_en": "Shanyin Road Historic District",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "近代住宅、里弄肌理与社区生活并存的历史风貌区",
+    "historical_names": []
+  },
+  {
+    "id": "linyang-road-district",
+    "name_zh": "溧阳路街区",
+    "name_en": "Linyang Road District",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、文化名人与街区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "north-sichuan-road-district",
+    "name_zh": "四川北路街区",
+    "name_en": "North Sichuan Road District",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、历史建筑与社区生活并存的街道",
+    "historical_names": []
+  },
+  {
+    "id": "north-suzhou-road-riverside-walk",
+    "name_zh": "北苏州路滨河步道",
+    "name_en": "North Suzhou Road Riverside Walk",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "苏州河北岸连接历史建筑与公共休闲的滨水步道",
+    "historical_names": []
+  },
+  {
+    "id": "broadway-mansions",
+    "name_zh": "上海大厦",
+    "name_en": "Broadway Mansions",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史酒店建筑与北外滩滨水空间",
+    "historical_names": []
+  },
+  {
+    "id": "astor-house-hotel",
+    "name_zh": "浦江饭店",
+    "name_en": "Astor House Hotel",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "近代酒店建筑与当代住宿、文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "left-wing-writers-site-memorial",
+    "name_zh": "中国左翼作家联盟成立大会会址纪念馆",
+    "name_en": "Site of the Founding Congress of the League of Left-Wing Writers",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "左翼文化运动历史与公共纪念展示空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "zhao-shiyan-former-residence",
+    "name_zh": "赵世炎旧居",
+    "name_en": "Zhao Shiyan Former Residence",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "革命历史纪念与城市文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "libai-martyr-former-residence",
+    "name_zh": "李白烈士故居",
+    "name_en": "Li Bai Martyr Former Residence",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人物纪念与革命历史展示空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "fourth-national-congress-memorial",
+    "name_zh": "中共四大纪念馆",
+    "name_en": "Memorial Hall of the Fourth National Congress of the CPC",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "党史纪念与公共文化展示空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "xiahai-temple",
+    "name_zh": "下海庙",
+    "name_en": "Xiahai Temple",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与社区环境并存，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "heping-park",
+    "name_zh": "和平公园",
+    "name_en": "Heping Park",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、生态景观与社区公共生活空间",
+    "historical_names": []
+  }
+]

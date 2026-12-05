@@ -1,0 +1,14 @@
+{
+  "status_flow": ["idea", "research", "draft", "review", "published", "archived"],
+  "publish_requirements": [
+    "content validation passes",
+    "Chinese and English versions are paired",
+    "sources are registered",
+    "text and media rights are declared",
+    "guide verification and review dates are present",
+    "a registered reviewer signs off; AI review is recorded as attestation: ai and never as a human signature"
+  ],
+  "machine_review": "Machine checks may assist triage but never create editorial_signoff or published status.",
+  "reviewer_registry": "Reviewers must be registered in data/reviewers.json before signing content.",
+  "ai_review_policy": "See AI_REVIEW_POLICY.md: reviewer id ai-editor, attestation ai, no human impersonation, no invented oral-history consent, no uncleared media published."
+}

@@ -1,0 +1,38 @@
+{
+  "collections": ["stories", "history", "places", "culture", "guide", "memories"],
+  "languages": ["zh", "en"],
+  "statuses": ["idea", "research", "draft", "review", "published", "archived"],
+  "priorities": ["P0", "P1", "P2", "P3"],
+  "eras": [
+    "自然与史前",
+    "古代",
+    "宋元明清",
+    "近代开埠与租界",
+    "民国时期",
+    "1949年后",
+    "改革开放以来",
+    "当代上海"
+  ],
+  "themes": [
+    "自然与环境",
+    "城市与空间",
+    "经济与产业",
+    "交通与基础设施",
+    "人口与社会",
+    "居住与日常",
+    "饮食与物产",
+    "教育与知识",
+    "医疗与公共卫生",
+    "宗教与信仰",
+    "语言与民俗",
+    "文学与艺术",
+    "影视与媒体",
+    "体育与娱乐",
+    "政治与法律",
+    "上海与世界",
+    "记忆与证据",
+    "当代生活"
+  ],
+  "sourceGrades": ["A", "B", "C", "D", "E"],
+  "claimTypes": ["fact", "interpretation", "disputed", "editorial", "legend", "memory", "contemporary"]
+}

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "songjiang-fangta-park",
+    "name_zh": "松江方塔园",
+    "name_en": "Fangta Park, Songjiang",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以方塔及历史文物建筑为核心的园林与公共游览空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-zuibaichi-park",
+    "name_zh": "松江醉白池公园",
+    "name_en": "Zuibaichi Park, Songjiang",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "古典园林与城市公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "sheshan-national-forest-park",
+    "name_zh": "佘山国家森林公园",
+    "name_en": "Sheshan National Forest Park",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "山地森林、历史建筑与公共游览空间",
+    "historical_names": []
+  },
+  {
+    "id": "sheshan-basilica",
+    "name_zh": "佘山圣母大教堂",
+    "name_en": "Sheshan Basilica of Our Lady",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "佘山山地景观中的历史宗教建筑",
+    "historical_names": []
+  },
+  {
+    "id": "tianma-mountain",
+    "name_zh": "天马山",
+    "name_en": "Tianma Mountain",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "松江九峰之一，山体与历史塔迹并存",
+    "historical_names": []
+  },
+  {
+    "id": "xiaokun-mountain",
+    "name_zh": "小昆山",
+    "name_en": "Xiaokun Mountain",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "松江九峰之一，兼具自然景观与历史人文记忆",
+    "historical_names": []
+  },
+  {
+    "id": "thames-town",
+    "name_zh": "泰晤士小镇",
+    "name_en": "Thames Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "特色街区、居住与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "sijiang-town",
+    "name_zh": "泗泾镇",
+    "name_en": "Sijiang Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、水乡环境与当代社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "sijiang-xiatang-street",
+    "name_zh": "泗泾下塘街",
+    "name_en": "Xiatang Street, Sijiang",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿河历史街巷与地方生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "chedun-town",
+    "name_zh": "车墩镇",
+    "name_en": "Chedun Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "影视文化、历史聚落与郊区城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "shihudang-town",
+    "name_zh": "石湖荡镇",
+    "name_en": "Shihudang Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡聚落、农业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-tang-sutra-pillar",
+    "name_zh": "松江唐经幢",
+    "name_en": "Songjiang Tang Stone Sutra Pillar",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "唐代经幢遗存与城市历史记忆空间",
+    "historical_names": []
+  },
+  {
+    "id": "xia-yunyi-xia-wanchun-tombs",
+    "name_zh": "夏允彝夏完淳父子墓",
+    "name_en": "Xia Yunyi and Xia Wanchun Father-Son Tombs",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "小昆山历史人物纪念地与墓葬遗存",
+    "historical_names": []
+  },
+  {
+    "id": "fengjing-ancient-town",
+    "name_zh": "枫泾古镇",
+    "name_en": "Fengjing Ancient Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "江南水乡古镇、历史街区与旅游生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshanzui-fishing-village",
+    "name_zh": "金山嘴渔村",
+    "name_en": "Jinshanzui Fishing Village",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨海渔业聚落、海渔文化与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "zhangyan-old-street",
+    "name_zh": "张堰老街",
+    "name_en": "Zhangyan Old Street",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街巷、传统建筑与地方生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "tinglin-archaeological-site-park",
+    "name_zh": "亭林遗址公园",
+    "name_en": "Tinglin Archaeological Site Park",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "考古遗址展示、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "nanshe-memorial-hall",
+    "name_zh": "上海南社纪念馆",
+    "name_en": "Shanghai Nanshe Memorial Hall",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "依托历史宅邸的近代文化人物纪念与展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "langxia-country-park",
+    "name_zh": "廊下郊野公园",
+    "name_en": "Langxia Country Park",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "田园景观、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-three-islands-reserve",
+    "name_zh": "上海金山三岛海洋生态自然保护区",
+    "name_en": "Shanghai Jinshan Three Islands Marine Ecological Nature Reserve",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "近海岛屿与海洋生态保护区域，访问安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "zhangyan-park",
+    "name_zh": "张堰公园",
+    "name_en": "Zhangyan Park",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林与社区公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhujing-town",
+    "name_zh": "朱泾镇",
+    "name_en": "Zhujing Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、河道与城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "lvxiang-town",
+    "name_zh": "吕巷镇",
+    "name_en": "Lvxiang Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、水果种植与郊区社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshanwei-town",
+    "name_zh": "金山卫镇",
+    "name_en": "Jinshanwei Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨海聚落、海防历史与当代城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "petrochemical-subdistrict",
+    "name_zh": "石化街道",
+    "name_en": "Petrochemical Subdistrict",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业发展、居住社区与城市生活并存",
+    "historical_names": []
+  }
+]

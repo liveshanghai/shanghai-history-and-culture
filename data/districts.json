@@ -1,0 +1,20 @@
+[
+  { "id": "huangpu", "name_zh": "黄浦区", "name_en": "Huangpu", "type": "中心城区" },
+  { "id": "xuhui", "name_zh": "徐汇区", "name_en": "Xuhui", "type": "中心城区" },
+  { "id": "changning", "name_zh": "长宁区", "name_en": "Changning", "type": "中心城区" },
+  { "id": "jingan", "name_zh": "静安区", "name_en": "Jing’an", "type": "中心城区" },
+  { "id": "putuo", "name_zh": "普陀区", "name_en": "Putuo", "type": "中心城区" },
+  { "id": "hongkou", "name_zh": "虹口区", "name_en": "Hongkou", "type": "中心城区" },
+  { "id": "yangpu", "name_zh": "杨浦区", "name_en": "Yangpu", "type": "中心城区" },
+  { "id": "pudong", "name_zh": "浦东新区", "name_en": "Pudong New Area", "type": "新区" },
+  { "id": "minhang", "name_zh": "闵行区", "name_en": "Minhang", "type": "郊区" },
+  { "id": "baoshan", "name_zh": "宝山区", "name_en": "Baoshan", "type": "郊区" },
+  { "id": "jiading", "name_zh": "嘉定区", "name_en": "Jiading", "type": "郊区" },
+  { "id": "qingpu", "name_zh": "青浦区", "name_en": "Qingpu", "type": "郊区" },
+  { "id": "songjiang", "name_zh": "松江区", "name_en": "Songjiang", "type": "郊区" },
+  { "id": "jinshan", "name_zh": "金山区", "name_en": "Jinshan", "type": "郊区" },
+  { "id": "fengxian", "name_zh": "奉贤区", "name_en": "Fengxian", "type": "郊区" },
+  { "id": "chongming", "name_zh": "崇明区", "name_en": "Chongming", "type": "岛屿区" },
+  { "id": "cross-city", "name_zh": "跨区", "name_en": "Cross-district", "type": "跨区" },
+  { "id": "regional", "name_zh": "区域与外部联系", "name_en": "Regional and external links", "type": "跨区域" }
+]

@@ -1,0 +1,4986 @@
+[
+  {
+    "id": "old-city",
+    "name_zh": "上海老城厢",
+    "name_en": "Shanghai Old City",
+    "district": "huangpu",
+    "coordinates": {
+      "lng": 121.485,
+      "lat": 31.225
+    },
+    "precision": "approx",
+    "current_status": "历史街区与遗址并存，部分空间已发生改变",
+    "historical_names": [
+      "上海县城",
+      "老城厢"
+    ]
+  },
+  {
+    "id": "suzhou-creek",
+    "name_zh": "苏州河",
+    "name_en": "Suzhou Creek",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "贯穿多个城区，沿线包含工业遗产、桥梁、社区和公共空间",
+    "historical_names": [
+      "吴淞江"
+    ]
+  },
+  {
+    "id": "the-bund",
+    "name_zh": "外滩",
+    "name_en": "The Bund",
+    "district": "huangpu",
+    "coordinates": {
+      "lng": 121.49,
+      "lat": 31.24
+    },
+    "precision": "approx",
+    "current_status": "历史建筑群与公共滨水空间",
+    "historical_names": [
+      "黄浦滩",
+      "外滩"
+    ]
+  },
+  {
+    "id": "m50",
+    "name_zh": "M50 创意园",
+    "name_en": "M50 Creative Park",
+    "district": "putuo",
+    "coordinates": {
+      "lng": 121.449,
+      "lat": 31.25
+    },
+    "precision": "approx",
+    "current_status": "由工业空间转用的创意园区",
+    "historical_names": [
+      "上海春明粗纺厂"
+    ]
+  },
+  {
+    "id": "zhujiajiao",
+    "name_zh": "朱家角古镇",
+    "name_en": "Zhujiajiao Ancient Town",
+    "district": "qingpu",
+    "coordinates": {
+      "lng": 121.056,
+      "lat": 31.112
+    },
+    "precision": "approx",
+    "current_status": "保存水乡格局的历史镇区",
+    "historical_names": [
+      "珠溪"
+    ]
+  },
+  {
+    "id": "chongming-island",
+    "name_zh": "崇明岛",
+    "name_en": "Chongming Island",
+    "district": "chongming",
+    "coordinates": {
+      "lng": 121.4,
+      "lat": 31.62
+    },
+    "precision": "approx",
+    "current_status": "上海重要岛屿与生态空间",
+    "historical_names": [
+      "崇明沙"
+    ]
+  },
+  {
+    "id": "shanghai-history-museum",
+    "name_zh": "上海市历史博物馆",
+    "name_en": "Shanghai History Museum",
+    "district": "huangpu",
+    "coordinates": {
+      "lng": 121.475,
+      "lat": 31.233
+    },
+    "precision": "approx",
+    "current_status": "位于南京西路325号的城市史博物馆；开放与预约信息行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "yuyuan-garden",
+    "name_zh": "豫园",
+    "name_en": "Yu Garden",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史园林与周边商业、居住空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-city-god-temple",
+    "name_zh": "上海城隍庙",
+    "name_en": "Shanghai City God Temple",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "宗教建筑与老城厢商业空间相邻",
+    "historical_names": []
+  },
+  {
+    "id": "xujiahui",
+    "name_zh": "徐家汇",
+    "name_en": "Xujiahui",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史宗教、教育与商业空间叠合的城区",
+    "historical_names": []
+  },
+  {
+    "id": "st-ignatius-cathedral",
+    "name_zh": "徐家汇天主堂",
+    "name_en": "St. Ignatius Cathedral",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑，使用与开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "wukang-road",
+    "name_zh": "武康路历史街区",
+    "name_en": "Wukang Road Historic District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街道生活与城市漫步空间",
+    "historical_names": []
+  },
+  {
+    "id": "north-bund",
+    "name_zh": "北外滩",
+    "name_en": "North Bund",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水空间、历史社区与城市更新并存",
+    "historical_names": []
+  },
+  {
+    "id": "lu-xun-park",
+    "name_zh": "鲁迅公园",
+    "name_en": "Lu Xun Park",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共公园与近代文化记忆空间",
+    "historical_names": [
+      "虹口公园"
+    ]
+  },
+  {
+    "id": "qibao-old-town",
+    "name_zh": "七宝古镇",
+    "name_en": "Qibao Ancient Town",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、商业与居住生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "nanxiang-old-town",
+    "name_zh": "南翔古镇",
+    "name_en": "Nanxiang Ancient Town",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区与水乡、商业空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-old-town",
+    "name_zh": "嘉定古城",
+    "name_en": "Jiading Old Town",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史城墙、水系与城镇空间记忆",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-old-town",
+    "name_zh": "松江老城",
+    "name_en": "Songjiang Old Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史县城与当代城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "guangfulin",
+    "name_zh": "广富林遗址",
+    "name_en": "Guangfulin Site",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "考古遗址与公共文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "dianshan-lake",
+    "name_zh": "淀山湖",
+    "name_en": "Dianshan Lake",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "上海西部重要湖泊与生态、休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-wetland",
+    "name_zh": "崇明东滩湿地",
+    "name_en": "Chongming Dongtan Wetland",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "重要湿地与生态保护空间，访问安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "south-bund",
+    "name_zh": "南外滩",
+    "name_en": "South Bund",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水空间、历史街区与城市更新并存",
+    "historical_names": []
+  },
+  {
+    "id": "xintiandi",
+    "name_zh": "新天地街区",
+    "name_en": "Xintiandi District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史里弄肌理与当代商业、公共生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "jing-an-temple",
+    "name_zh": "静安寺",
+    "name_en": "Jing’an Temple",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与高密度城区环境并存",
+    "historical_names": []
+  },
+  {
+    "id": "jade-buddha-temple",
+    "name_zh": "玉佛禅寺",
+    "name_en": "Jade Buddha Temple",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "longhua-temple",
+    "name_zh": "龙华寺",
+    "name_en": "Longhua Temple",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "longhua-pagoda",
+    "name_zh": "龙华塔",
+    "name_en": "Longhua Pagoda",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史建筑与周边城市景观",
+    "historical_names": []
+  },
+  {
+    "id": "zhenru-temple",
+    "name_zh": "真如寺",
+    "name_en": "Zhenru Temple",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与社区环境",
+    "historical_names": []
+  },
+  {
+    "id": "lujiazui",
+    "name_zh": "陆家嘴",
+    "name_en": "Lujiazui",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "现代金融中心与历史滨水空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "pudong-riverfront",
+    "name_zh": "浦东滨江",
+    "name_en": "Pudong Riverfront",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业记忆、公共空间与当代城市景观交织",
+    "historical_names": []
+  },
+  {
+    "id": "baoshan-coast",
+    "name_zh": "宝山滨江",
+    "name_en": "Baoshan Waterfront",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "港口、工业与滨水公共空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "wusong-mouth",
+    "name_zh": "吴淞口",
+    "name_en": "Wusong Mouth",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江与黄浦江交汇区域的重要港口与滨水空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-coast",
+    "name_zh": "金山海岸",
+    "name_en": "Jinshan Coast",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "海岸环境、渔业与休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengxian-coast",
+    "name_zh": "奉贤海岸",
+    "name_en": "Fengxian Coast",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "海岸环境、聚落与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "fahua-pagoda",
+    "name_zh": "法华塔",
+    "name_en": "Fahua Pagoda",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "嘉定古城历史建筑与城市记忆",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-jewish-refugee-museum",
+    "name_zh": "上海犹太难民纪念馆",
+    "name_en": "Shanghai Jewish Refugees Museum",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史记忆与公共文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "lu-xun-memorial",
+    "name_zh": "鲁迅纪念馆",
+    "name_en": "Lu Xun Memorial",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人物纪念与文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-postal-museum",
+    "name_zh": "上海邮政博物馆",
+    "name_en": "Shanghai Postal Museum",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "邮政历史与城市通信文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-film-museum",
+    "name_zh": "上海电影博物馆",
+    "name_en": "Shanghai Film Museum",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "电影历史与城市文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "power-station-of-art",
+    "name_zh": "上海当代艺术博物馆",
+    "name_en": "Power Station of Art",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "工业遗产转用的当代艺术空间",
+    "historical_names": []
+  },
+  {
+    "id": "rockbund-art-museum",
+    "name_zh": "外滩美术馆",
+    "name_en": "Rockbund Art Museum",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史街区中的当代艺术空间",
+    "historical_names": []
+  },
+  {
+    "id": "fuxing-park",
+    "name_zh": "复兴公园",
+    "name_en": "Fuxing Park",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史公园与城市公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "peoples-square",
+    "name_zh": "人民广场",
+    "name_en": "People’s Square",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "城市公共空间与文化设施集中区域",
+    "historical_names": []
+  },
+  {
+    "id": "nanjing-road",
+    "name_zh": "南京路街区",
+    "name_en": "Nanjing Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、步行与历史建筑并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "huaihai-road",
+    "name_zh": "淮海中路街区",
+    "name_en": "Middle Huaihai Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、住宅与历史文化空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "anfu-road",
+    "name_zh": "安福路街区",
+    "name_en": "Anfu Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街区与当代文化消费空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-music-valley",
+    "name_zh": "上海音乐谷",
+    "name_en": "Shanghai Music Valley",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业空间与音乐文化转用区域",
+    "historical_names": []
+  },
+  {
+    "id": "daning-park",
+    "name_zh": "大宁公园",
+    "name_en": "Daning Park",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公共绿地与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "putuo-museum",
+    "name_zh": "普陀区博物馆",
+    "name_en": "Putuo Museum",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "区域历史与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "hongqiao",
+    "name_zh": "虹桥地区",
+    "name_en": "Hongqiao Area",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "交通、商务与历史聚落空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "xinhua-road",
+    "name_zh": "新华路街区",
+    "name_en": "Xinhua Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅与街区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiangsu-road",
+    "name_zh": "江苏路街区",
+    "name_en": "Jiangsu Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "fudan-old-campus",
+    "name_zh": "复旦大学历史校园",
+    "name_en": "Fudan University Historic Campus",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育历史与校园文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "tongji-old-campus",
+    "name_zh": "同济大学历史校园",
+    "name_en": "Tongji University Historic Campus",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育历史与校园文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "wusong-paotaiwan",
+    "name_zh": "吴淞炮台湾湿地森林公园",
+    "name_en": "Wusong Paotaiwan Wetland Forest Park",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨江生态、工业记忆与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-museum",
+    "name_zh": "嘉定博物馆",
+    "name_en": "Jiading Museum",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "区域历史与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "qingpu-museum",
+    "name_zh": "青浦博物馆",
+    "name_en": "Qingpu Museum",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "区域历史、水乡文化与考古展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-museum",
+    "name_zh": "松江博物馆",
+    "name_en": "Songjiang Museum",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "松江历史与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-museum",
+    "name_zh": "金山区博物馆",
+    "name_en": "Jinshan Museum",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "区域历史与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-museum",
+    "name_zh": "崇明区博物馆",
+    "name_en": "Chongming Museum",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "岛屿历史、生态与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-library",
+    "name_zh": "上海图书馆",
+    "name_en": "Shanghai Library",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共图书馆、地方文献与城市知识空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-museum-east",
+    "name_zh": "上海博物馆东馆",
+    "name_en": "Shanghai Museum East",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "博物馆、公共文化与城市滨水空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-museum-peoples-square",
+    "name_zh": "上海博物馆人民广场馆",
+    "name_en": "Shanghai Museum at People’s Square",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "博物馆与中心城区公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "china-art-museum",
+    "name_zh": "中华艺术宫",
+    "name_en": "China Art Museum",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "艺术展示与城市公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-planning-exhibition-center",
+    "name_zh": "上海城市规划展示馆",
+    "name_en": "Shanghai Urban Planning Exhibition Center",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市规划、历史空间与公共展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-science-museum",
+    "name_zh": "上海科技馆",
+    "name_en": "Shanghai Science and Technology Museum",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "科学教育与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-natural-history-museum",
+    "name_zh": "上海自然博物馆",
+    "name_en": "Shanghai Natural History Museum",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "自然历史、生态与公共教育空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-childrens-museum",
+    "name_zh": "上海儿童博物馆",
+    "name_en": "Shanghai Children’s Museum",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "儿童教育与家庭公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-maritime-museum",
+    "name_zh": "中国航海博物馆",
+    "name_en": "China Maritime Museum",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "航海、港口与城市文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-auto-museum",
+    "name_zh": "上海汽车博物馆",
+    "name_en": "Shanghai Automobile Museum",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "工业、技术与交通文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-wenmiao",
+    "name_zh": "上海文庙",
+    "name_en": "Shanghai Confucian Temple",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史文教与老城厢文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-wenmiao",
+    "name_zh": "静安文庙",
+    "name_en": "Jing’an Confucian Temple",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史文教与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-confucius-temple",
+    "name_zh": "嘉定孔庙",
+    "name_en": "Jiading Confucian Temple",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "古城文教与历史建筑空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-confucius-temple",
+    "name_zh": "松江孔庙",
+    "name_en": "Songjiang Confucian Temple",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "松江古城文教与历史建筑空间",
+    "historical_names": []
+  },
+  {
+    "id": "donglin-temple",
+    "name_zh": "东林寺",
+    "name_en": "Donglin Temple",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "宗教建筑与地方文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-temple",
+    "name_zh": "金山寺",
+    "name_en": "Jinshan Temple",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "宗教建筑与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "caoyang-new-village",
+    "name_zh": "曹杨新村",
+    "name_en": "Caoyang New Village",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工人住宅、社区生活与城市居住史空间",
+    "historical_names": []
+  },
+  {
+    "id": "pingliang-road",
+    "name_zh": "平凉路街区",
+    "name_en": "Pingliang Road District",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业、居住与社区生活并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "putuo-zhenru",
+    "name_zh": "真如地区",
+    "name_en": "Zhenru Area",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "古镇记忆、宗教与当代社区并存",
+    "historical_names": []
+  },
+  {
+    "id": "hengshan-road",
+    "name_zh": "衡山路街区",
+    "name_en": "Hengshan Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街区、居住与当代文化生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "fuxingxi-road",
+    "name_zh": "复兴西路街区",
+    "name_en": "West Fuxing Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街区生活与文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-botanical-garden",
+    "name_zh": "上海植物园",
+    "name_en": "Shanghai Botanical Garden",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "植物、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-zoo",
+    "name_zh": "上海动物园",
+    "name_en": "Shanghai Zoo",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "动物、公共教育与城市休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "sheshan",
+    "name_zh": "佘山地区",
+    "name_en": "Sheshan Area",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "山地、宗教、教育与休闲空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-city-beach",
+    "name_zh": "金山城市沙滩",
+    "name_en": "Jinshan City Beach",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "海岸、公共休闲与城市生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "baoshan-gucun-park",
+    "name_zh": "顾村公园",
+    "name_en": "Gucun Park",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、樱花与社区公共生活",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-jiao-tong-old-campus",
+    "name_zh": "上海交通大学历史校园",
+    "name_en": "Shanghai Jiao Tong University Historic Campus",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育历史与校园文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "east-china-normal-university",
+    "name_zh": "华东师范大学",
+    "name_en": "East China Normal University",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、教师教育与校园文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-university-finance-economics",
+    "name_zh": "上海财经大学",
+    "name_en": "Shanghai University of Finance and Economics",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育与城市知识空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-studies",
+    "name_zh": "上海外国语大学",
+    "name_en": "Shanghai International Studies University",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、语言与国际交流空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-normal-university",
+    "name_zh": "上海师范大学",
+    "name_en": "Shanghai Normal University",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育与教师教育空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-conservatory-of-music",
+    "name_zh": "上海音乐学院",
+    "name_en": "Shanghai Conservatory of Music",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "音乐教育、历史建筑与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-theatre-academy",
+    "name_zh": "上海戏剧学院",
+    "name_en": "Shanghai Theatre Academy",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "戏剧教育、表演艺术与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "1933-old-millfun",
+    "name_zh": "1933老场坊",
+    "name_en": "1933 Old Millfun",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "工业遗产转用的创意与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhangjiang",
+    "name_zh": "张江地区",
+    "name_en": "Zhangjiang Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "科技产业、研究园区与城市新区空间",
+    "historical_names": []
+  },
+  {
+    "id": "sanlin",
+    "name_zh": "三林地区",
+    "name_en": "Sanlin Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、社区与城市发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhuqiao",
+    "name_zh": "周浦地区",
+    "name_en": "Zhoupu Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、社区与商业生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "waigang",
+    "name_zh": "外冈镇",
+    "name_en": "Waigang Town",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "江南市镇、农业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "anting",
+    "name_zh": "安亭镇",
+    "name_en": "Anting Town",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "汽车产业、历史镇区与城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "huating",
+    "name_zh": "华亭镇",
+    "name_en": "Huating Town",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与郊区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xujing",
+    "name_zh": "徐泾镇",
+    "name_en": "Xujing Town",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡、交通与城镇发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "baihe",
+    "name_zh": "白鹤镇",
+    "name_en": "Baihe Town",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡、历史聚落与农业空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinze",
+    "name_zh": "金泽镇",
+    "name_en": "Jinze Town",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡、古桥与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhangyan",
+    "name_zh": "张堰镇",
+    "name_en": "Zhangyan Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、文化与郊区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "tinglin",
+    "name_zh": "亭林镇",
+    "name_en": "Tinglin Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、农业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhuanghang",
+    "name_zh": "庄行镇",
+    "name_en": "Zhuanghang Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、农业与郊区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengcheng",
+    "name_zh": "奉城镇",
+    "name_en": "Fengcheng Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、城镇生活与区域联系",
+    "historical_names": []
+  },
+  {
+    "id": "wusong",
+    "name_zh": "吴淞地区",
+    "name_en": "Wusong Area",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "港口、工业与滨水社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "gaoqiao",
+    "name_zh": "高桥镇",
+    "name_en": "Gaoqiao Town",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、工业与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "pujiang",
+    "name_zh": "浦江镇",
+    "name_en": "Pujiang Town",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、生态与城镇发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "beiqiao",
+    "name_zh": "北桥地区",
+    "name_en": "Beiqiao Area",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、产业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "hongkou",
+    "name_zh": "虹口地区",
+    "name_en": "Hongkou Area",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水、移民、教育与社区历史并存的城区",
+    "historical_names": []
+  },
+  {
+    "id": "laoximen",
+    "name_zh": "老西门地区",
+    "name_en": "Laoximen Area",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史街区与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xiaonanmen",
+    "name_zh": "小南门地区",
+    "name_en": "Xiaonanmen Area",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "老城厢、滨水与社区历史空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-grand-theatre",
+    "name_zh": "上海大剧院",
+    "name_en": "Shanghai Grand Theatre",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市表演艺术与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-concert-hall",
+    "name_zh": "上海音乐厅",
+    "name_en": "Shanghai Concert Hall",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "音乐表演与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "kangjian",
+    "name_zh": "康健地区",
+    "name_en": "Kangjian Area",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "居住、社区与城市生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-west-bund",
+    "name_zh": "上海西岸",
+    "name_en": "Shanghai West Bund",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水公共空间、艺术与城市更新",
+    "historical_names": []
+  },
+  {
+    "id": "zi-ka-wei-library",
+    "name_zh": "徐家汇藏书楼",
+    "name_en": "Zi-Ka-Wei Library",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史文献、建筑与城市知识空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-meteorological-museum",
+    "name_zh": "上海气象博物馆",
+    "name_en": "Shanghai Meteorological Museum",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "气象、科学与城市历史展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "tianshan-road",
+    "name_zh": "天山路街区",
+    "name_en": "Tianshan Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、居住与社区生活街区",
+    "historical_names": []
+  },
+  {
+    "id": "beixinjing",
+    "name_zh": "北新泾地区",
+    "name_en": "Beixinjing Area",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落与当代社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhongshan-park",
+    "name_zh": "中山公园",
+    "name_en": "Zhongshan Park",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、公共生活与历史景观",
+    "historical_names": []
+  },
+  {
+    "id": "hongqiao-art-center",
+    "name_zh": "虹桥艺术中心",
+    "name_en": "Hongqiao Art Center",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "表演艺术与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-old-town",
+    "name_zh": "静安老城地区",
+    "name_en": "Jing’an Old Town Area",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史街区与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "pengpu",
+    "name_zh": "彭浦地区",
+    "name_en": "Pengpu Area",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工人住宅、社区与城市居住史",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-library",
+    "name_zh": "静安区图书馆",
+    "name_en": "Jing’an District Library",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读与地方知识空间",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-park",
+    "name_zh": "静安公园",
+    "name_en": "Jing’an Park",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公共绿地与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "putuo-old-town",
+    "name_zh": "普陀老城地区",
+    "name_en": "Putuo Old Town Area",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、宗教与社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "shiquan-road",
+    "name_zh": "石泉路街区",
+    "name_en": "Shiquan Road District",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工人住宅、工业与邻里日常",
+    "historical_names": []
+  },
+  {
+    "id": "putuo-riverfront",
+    "name_zh": "普陀苏河湾",
+    "name_en": "Putuo Suzhou Creek Waterfront",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水更新、工业遗产与公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-textile-museum",
+    "name_zh": "上海纺织博物馆",
+    "name_en": "Shanghai Textile Museum",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纺织工业、劳动与城市文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiangwanzai",
+    "name_zh": "江湾镇",
+    "name_en": "Jiangwanzai Town",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、教育与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "tilanqiao",
+    "name_zh": "提篮桥地区",
+    "name_en": "Tilanqiao Area",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "移民、市场与社区历史空间",
+    "historical_names": []
+  },
+  {
+    "id": "hongkou-library",
+    "name_zh": "虹口区图书馆",
+    "name_en": "Hongkou District Library",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读与地方文献空间",
+    "historical_names": []
+  },
+  {
+    "id": "hongkou-football-stadium",
+    "name_zh": "虹口足球场",
+    "name_en": "Hongkou Football Stadium",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、城市记忆与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangpu-old-town",
+    "name_zh": "杨浦老城地区",
+    "name_en": "Yangpu Old Town Area",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业、教育与社区历史空间",
+    "historical_names": []
+  },
+  {
+    "id": "wujiaochang",
+    "name_zh": "五角场地区",
+    "name_en": "Wujiaochang Area",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "城市商业、教育与公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "xinjiangwan-city",
+    "name_zh": "新江湾城",
+    "name_en": "New Jiangwan City",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "生态、社区与当代城市空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangpu-library",
+    "name_zh": "杨浦区图书馆",
+    "name_en": "Yangpu District Library",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、工业记忆与地方知识",
+    "historical_names": []
+  },
+  {
+    "id": "pudong-old-town",
+    "name_zh": "浦东老城地区",
+    "name_en": "Pudong Old Town Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、街区与城市变迁",
+    "historical_names": []
+  },
+  {
+    "id": "huamu",
+    "name_zh": "花木地区",
+    "name_en": "Huamu Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "社区、生态与城市公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "tangzhen",
+    "name_zh": "唐镇",
+    "name_en": "Tangzhen Town",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落与郊区城镇生活",
+    "historical_names": []
+  },
+  {
+    "id": "caolu",
+    "name_zh": "曹路地区",
+    "name_en": "Caolu Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "聚落、产业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-library-east",
+    "name_zh": "上海图书馆东馆",
+    "name_en": "Shanghai Library East",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、建筑与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-ocean-aquarium",
+    "name_zh": "上海海洋水族馆",
+    "name_en": "Shanghai Ocean Aquarium",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "海洋、科普与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-old-town",
+    "name_zh": "闵行老城地区",
+    "name_en": "Minhang Old Town Area",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落与城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "meilong",
+    "name_zh": "梅陇地区",
+    "name_en": "Meilong Area",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "居住、交通与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "huacao",
+    "name_zh": "华漕地区",
+    "name_en": "Huacao Area",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡、聚落与城镇发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhuanqiao",
+    "name_zh": "颛桥地区",
+    "name_en": "Zhuanqiao Area",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、工业与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-museum",
+    "name_zh": "闵行区博物馆",
+    "name_en": "Minhang Museum",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "区域历史与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "baoshan-old-town",
+    "name_zh": "宝山老城地区",
+    "name_en": "Baoshan Old Town Area",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "港口、工业与社区历史空间",
+    "historical_names": []
+  },
+  {
+    "id": "luojing",
+    "name_zh": "罗泾镇",
+    "name_en": "Luojing Town",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与郊区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "yanghang",
+    "name_zh": "杨行镇",
+    "name_en": "Yanghang Town",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、产业与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "dachang",
+    "name_zh": "大场镇",
+    "name_en": "Dachang Town",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业、居住与城市发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "baoshan-museum",
+    "name_zh": "宝山区博物馆",
+    "name_en": "Baoshan Museum",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "区域历史、港口与地方文化展示",
+    "historical_names": []
+  },
+  {
+    "id": "huangdu",
+    "name_zh": "黄渡地区",
+    "name_en": "Huangdu Area",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、交通与城镇生活",
+    "historical_names": []
+  },
+  {
+    "id": "xuhang",
+    "name_zh": "徐行地区",
+    "name_en": "Xuhang Area",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "草编、农业与地方工艺传统",
+    "historical_names": []
+  },
+  {
+    "id": "jiangqiao",
+    "name_zh": "江桥地区",
+    "name_en": "Jiangqiao Area",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "聚落、商业与城市发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-library",
+    "name_zh": "嘉定区图书馆",
+    "name_en": "Jiading District Library",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "地方文献、阅读与城市知识空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-auto-city",
+    "name_zh": "上海国际汽车城",
+    "name_en": "Shanghai International Automobile City",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "汽车产业、技术与城镇空间",
+    "historical_names": []
+  },
+  {
+    "id": "qingpu-old-town",
+    "name_zh": "青浦老城",
+    "name_en": "Qingpu Old Town",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史县城、水道与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "zhaoxiang",
+    "name_zh": "赵巷镇",
+    "name_en": "Zhaoxiang Town",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与郊区发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "qingpu-library",
+    "name_zh": "青浦区图书馆",
+    "name_en": "Qingpu District Library",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "地方文献、阅读与水乡文化",
+    "historical_names": []
+  },
+  {
+    "id": "qingpu-wetland",
+    "name_zh": "青西郊野公园",
+    "name_en": "Qingxi Country Park",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "湿地、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "qingpu-wenmiao",
+    "name_zh": "青浦文庙",
+    "name_en": "Qingpu Confucian Temple",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史文教与地方文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "xinqiao",
+    "name_zh": "新桥镇",
+    "name_en": "Xinqiao Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、产业与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "tinglin-songjiang",
+    "name_zh": "亭林镇（松江）",
+    "name_en": "Tinglin Town, Songjiang",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、文化与郊区生活",
+    "historical_names": []
+  },
+  {
+    "id": "maogang",
+    "name_zh": "泖港镇",
+    "name_en": "Maogang Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡、农业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "yexie",
+    "name_zh": "叶榭镇",
+    "name_en": "Yexie Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、农业与地方社会",
+    "historical_names": []
+  },
+  {
+    "id": "dongjing",
+    "name_zh": "洞泾镇",
+    "name_en": "Dongjing Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "聚落、产业与城镇发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-film-park",
+    "name_zh": "上海影视乐园",
+    "name_en": "Shanghai Film Park",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "影视文化、历史场景与公共参观空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-old-town",
+    "name_zh": "金山老城",
+    "name_en": "Jinshan Old Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、海岸与城镇生活",
+    "historical_names": []
+  },
+  {
+    "id": "caojing",
+    "name_zh": "漕泾镇",
+    "name_en": "Caojing Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "海岸、聚落与郊区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "langxia",
+    "name_zh": "廊下镇",
+    "name_en": "Langxia Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与地方文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanyang",
+    "name_zh": "山阳镇",
+    "name_en": "Shanyang Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、海岸与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-library",
+    "name_zh": "金山区图书馆",
+    "name_en": "Jinshan District Library",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "地方文献、阅读与海岸文化",
+    "historical_names": []
+  },
+  {
+    "id": "fengxian-old-town",
+    "name_zh": "奉贤老城",
+    "name_en": "Fengxian Old Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落与城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "nanqiao",
+    "name_zh": "南桥地区",
+    "name_en": "Nanqiao Area",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "城镇中心、社区与公共生活",
+    "historical_names": []
+  },
+  {
+    "id": "qingcun",
+    "name_zh": "青村镇",
+    "name_en": "Qingcun Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、文化与郊区生活",
+    "historical_names": []
+  },
+  {
+    "id": "haiwan",
+    "name_zh": "海湾地区",
+    "name_en": "Haiwan Area",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "海岸、教育与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengxian-museum",
+    "name_zh": "奉贤区博物馆",
+    "name_en": "Fengxian Museum",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "区域历史与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-old-town",
+    "name_zh": "崇明老城",
+    "name_en": "Chongming Old Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "岛屿聚落、河道与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "hengsha-island",
+    "name_zh": "横沙岛",
+    "name_en": "Hengsha Island",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "岛屿农业、聚落与生态空间",
+    "historical_names": []
+  },
+  {
+    "id": "changxing-island",
+    "name_zh": "长兴岛",
+    "name_en": "Changxing Island",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "岛屿工业、港口与社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "gangyan",
+    "name_zh": "港沿地区",
+    "name_en": "Gangyan Area",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与岛屿生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "dongping-national-forest-park",
+    "name_zh": "东平国家森林公园",
+    "name_en": "Dongping National Forest Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "森林、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "middle-sichuan-road",
+    "name_zh": "四川中路街区",
+    "name_en": "Middle Sichuan Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、金融建筑与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "fujian-road",
+    "name_zh": "福建路街区",
+    "name_en": "Fujian Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、历史建筑与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "zhejiang-road",
+    "name_zh": "浙江路街区",
+    "name_en": "Zhejiang Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、居住与城市记忆空间",
+    "historical_names": []
+  },
+  {
+    "id": "longhua-area",
+    "name_zh": "龙华地区",
+    "name_en": "Longhua Area",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "宗教、工业与城市更新空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "tianlin",
+    "name_zh": "田林地区",
+    "name_en": "Tianlin Area",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "住宅、教育与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "hongmei",
+    "name_zh": "虹梅地区",
+    "name_en": "Hongmei Area",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "产业、园区与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "changning-old-town",
+    "name_zh": "长宁老城地区",
+    "name_en": "Changning Old Town Area",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落与当代社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "xinjing",
+    "name_zh": "新泾地区",
+    "name_en": "Xinjing Area",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡记忆、居住与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "hongqiao-riverfront",
+    "name_zh": "虹桥滨水空间",
+    "name_en": "Hongqiao Waterfront",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "滨水、交通与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "linfen-road",
+    "name_zh": "临汾路街区",
+    "name_en": "Linfen Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工人住宅与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-civic-center",
+    "name_zh": "静安公共文化中心",
+    "name_en": "Jing’an Civic Cultural Center",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共文化、社区活动与城市生活",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-sports-center",
+    "name_zh": "静安体育中心",
+    "name_en": "Jing’an Sports Center",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "wuning-road",
+    "name_zh": "武宁路街区",
+    "name_en": "Wuning Road District",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通、商业与社区生活街区",
+    "historical_names": []
+  },
+  {
+    "id": "taopu",
+    "name_zh": "桃浦地区",
+    "name_en": "Taopu Area",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业、生态转型与社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "putuo-science-center",
+    "name_zh": "普陀科技馆",
+    "name_en": "Putuo Science and Technology Center",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "科学教育与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "duolun-road",
+    "name_zh": "多伦路街区",
+    "name_en": "Duolun Road District",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史建筑、文化与社区记忆",
+    "historical_names": []
+  },
+  {
+    "id": "quyang",
+    "name_zh": "曲阳地区",
+    "name_en": "Quyang Area",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "住宅、社区与公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "liangcheng",
+    "name_zh": "凉城地区",
+    "name_en": "Liangcheng Area",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "居住、教育与社区服务空间",
+    "historical_names": []
+  },
+  {
+    "id": "siping-road",
+    "name_zh": "四平路街区",
+    "name_en": "Siping Road District",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "教育、交通与城市生活街区",
+    "historical_names": []
+  },
+  {
+    "id": "dinghai",
+    "name_zh": "定海路街区",
+    "name_en": "Dinghai Road District",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业、工人住宅与邻里日常",
+    "historical_names": []
+  },
+  {
+    "id": "yangpu-riverfront",
+    "name_zh": "杨浦滨江",
+    "name_en": "Yangpu Waterfront",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业遗产、公共空间与城市更新",
+    "historical_names": []
+  },
+  {
+    "id": "nanmatou",
+    "name_zh": "南码头地区",
+    "name_en": "Nanmatou Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "港口、工业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-expo-park",
+    "name_zh": "世博公园",
+    "name_en": "Shanghai Expo Park",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "世博记忆、滨水生态与公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "pudong-civic-center",
+    "name_zh": "浦东公共文化中心",
+    "name_en": "Pudong Civic Cultural Center",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共文化、艺术与城市生活",
+    "historical_names": []
+  },
+  {
+    "id": "yuan-shen-sports-center",
+    "name_zh": "源深体育中心",
+    "name_en": "Yuanshen Sports Center",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "wujing",
+    "name_zh": "吴泾地区",
+    "name_en": "Wujing Area",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业、教育滨江与社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-library",
+    "name_zh": "闵行区图书馆",
+    "name_en": "Minhang District Library",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读与地方知识空间",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-riverside",
+    "name_zh": "闵行滨江",
+    "name_en": "Minhang Waterfront",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "滨水生态、工业记忆与公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "gucun",
+    "name_zh": "顾村地区",
+    "name_en": "Gucun Area",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、公园与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "yuepu",
+    "name_zh": "月浦地区",
+    "name_en": "Yuepu Area",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业、聚落与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "baoshan-library",
+    "name_zh": "宝山区图书馆",
+    "name_en": "Baoshan District Library",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、工业记忆与地方知识",
+    "historical_names": []
+  },
+  {
+    "id": "luxiang",
+    "name_zh": "娄塘地区",
+    "name_en": "Luxiang Area",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、商贸与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-sports-center",
+    "name_zh": "嘉定体育中心",
+    "name_en": "Jiading Sports Center",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-rural",
+    "name_zh": "嘉定郊野地区",
+    "name_en": "Jiading Countryside",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与郊区生态空间",
+    "historical_names": []
+  },
+  {
+    "id": "liantang",
+    "name_zh": "莲塘地区",
+    "name_en": "Liantang Area",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡、聚落与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xiayang",
+    "name_zh": "夏阳地区",
+    "name_en": "Xiayang Area",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "行政、商业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "qingpu-riverfront",
+    "name_zh": "青浦滨水空间",
+    "name_en": "Qingpu Waterfront",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "河道、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-library",
+    "name_zh": "松江区图书馆",
+    "name_en": "Songjiang District Library",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读与地方文献空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-riverfront",
+    "name_zh": "松江滨江",
+    "name_en": "Songjiang Waterfront",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "河道、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-university-town",
+    "name_zh": "松江大学城",
+    "name_en": "Songjiang University Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、校园与城市新区空间",
+    "historical_names": []
+  },
+  {
+    "id": "xinbang",
+    "name_zh": "新浜镇",
+    "name_en": "Xinbang Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、水乡与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-industrial-park",
+    "name_zh": "金山工业园区",
+    "name_en": "Jinshan Industrial Park",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业、产业与城镇发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-sports-center",
+    "name_zh": "金山区体育中心",
+    "name_en": "Jinshan Sports Center",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-riverfront",
+    "name_zh": "金山滨水空间",
+    "name_en": "Jinshan Waterfront",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "海岸、河道与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengxian-library",
+    "name_zh": "奉贤区图书馆",
+    "name_en": "Fengxian District Library",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读与地方知识空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengxian-sports-center",
+    "name_zh": "奉贤区体育中心",
+    "name_en": "Fengxian Sports Center",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengxian-riverfront",
+    "name_zh": "奉贤滨水空间",
+    "name_en": "Fengxian Waterfront",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "海岸、河道与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-library",
+    "name_zh": "崇明区图书馆",
+    "name_en": "Chongming District Library",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、岛屿记忆与地方知识",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-sports-center",
+    "name_zh": "崇明区体育中心",
+    "name_en": "Chongming Sports Center",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与社区公共活动",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-riverfront",
+    "name_zh": "崇明滨水空间",
+    "name_en": "Chongming Waterfront",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "岛屿河道、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "century-park",
+    "name_zh": "世纪公园",
+    "name_en": "Century Park",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "baxianqiao-district",
+    "name_zh": "八仙桥街区",
+    "name_en": "Baxianqiao District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "老城厢边缘、商业与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "central-tibet-road-district",
+    "name_zh": "西藏中路街区",
+    "name_en": "Central Tibet Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、商业与城市公共生活",
+    "historical_names": []
+  },
+  {
+    "id": "east-beijing-road-district",
+    "name_zh": "北京东路街区",
+    "name_en": "East Beijing Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、金融建筑与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "jiujiang-road-district",
+    "name_zh": "九江路街区",
+    "name_en": "Jiujiang Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、建筑与商业生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "hankou-road-district",
+    "name_zh": "汉口路街区",
+    "name_en": "Hankou Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、报馆旧址与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "east-yanan-road-district",
+    "name_zh": "延安东路街区",
+    "name_en": "East Yan’an Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通干道、历史建筑与街区更新并存",
+    "historical_names": []
+  },
+  {
+    "id": "sinan-road-district",
+    "name_zh": "思南路街区",
+    "name_en": "Sinan Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街区生活与城市漫步空间",
+    "historical_names": []
+  },
+  {
+    "id": "gaolan-road-district",
+    "name_zh": "皋兰路街区",
+    "name_en": "Gaolan Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅与街区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "south-maoming-road-district",
+    "name_zh": "茂名南路街区",
+    "name_en": "South Maoming Road District",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、商业与街区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "sun-yat-sen-former-residence-memorial",
+    "name_zh": "上海孙中山故居纪念馆",
+    "name_en": "Shanghai Sun Yat-sen Former Residence Memorial",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史人物故居与纪念展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "taofeng-memorial",
+    "name_zh": "上海韬奋纪念馆",
+    "name_en": "Shanghai Taofeng Memorial",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人物纪念、出版文化与历史建筑空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "china-trade-union-secretariat-site",
+    "name_zh": "中国劳动组合书记部旧址陈列馆",
+    "name_en": "China Trade Union Secretariat Site Museum",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "工人运动历史与纪念展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "first-cpc-national-congress-site",
+    "name_zh": "中国共产党第一次全国代表大会会址纪念馆",
+    "name_en": "Memorial Hall of the First National Congress of the Communist Party of China",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "革命历史纪念与公共文化空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "wukang-mansion",
+    "name_zh": "武康大楼",
+    "name_en": "Wukang Mansion",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史公寓建筑与街角公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "gaoan-road-district",
+    "name_zh": "高安路街区",
+    "name_en": "Gao’an Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街区生活与城市漫步空间",
+    "historical_names": []
+  },
+  {
+    "id": "dongping-road-district",
+    "name_zh": "东平路街区",
+    "name_en": "Dongping Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、街角花园与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "taojiang-road-district",
+    "name_zh": "桃江路街区",
+    "name_en": "Taojiang Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅与街区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "yueyang-road-district",
+    "name_zh": "岳阳路街区",
+    "name_en": "Yueyang Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史建筑、文化机构与街区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "jiashan-road-district",
+    "name_zh": "嘉善路街区",
+    "name_en": "Jiashan Road District",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街区、商业与日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "longhua-martyrs-cemetery",
+    "name_zh": "龙华烈士陵园",
+    "name_en": "Longhua Martyrs’ Cemetery",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纪念园区、公共绿地与历史教育空间",
+    "historical_names": []
+  },
+  {
+    "id": "xujiahui-park",
+    "name_zh": "徐家汇公园",
+    "name_en": "Xujiahui Park",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、公共活动与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xuhui-district-library",
+    "name_zh": "徐汇区图书馆",
+    "name_en": "Xuhui District Library",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、地方文献与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-chinese-painting-academy",
+    "name_zh": "上海中国画院",
+    "name_en": "Shanghai Chinese Painting Academy",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "中国画创作、研究、展览与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-symphony-hall",
+    "name_zh": "上海交响乐团音乐厅",
+    "name_en": "Shanghai Symphony Hall",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "交响乐演出与城市公共文化空间，演出安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-arts-and-crafts-museum",
+    "name_zh": "上海工艺美术博物馆",
+    "name_en": "Shanghai Arts and Crafts Museum",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "传统工艺、历史建筑与公共展示空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-theatre-arts-center",
+    "name_zh": "上海话剧艺术中心",
+    "name_en": "Shanghai Theatre Arts Centre",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "话剧创作、演出与城市公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "yuyuan-road-district",
+    "name_zh": "愚园路街区",
+    "name_en": "Yuyuan Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、社区生活与街区更新并存",
+    "historical_names": []
+  },
+  {
+    "id": "wuyi-road-district",
+    "name_zh": "武夷路街区",
+    "name_en": "Wuyi Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街区、城市更新与日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "dingxi-road-district",
+    "name_zh": "定西路街区",
+    "name_en": "Dingxi Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、餐饮与社区生活街区",
+    "historical_names": []
+  },
+  {
+    "id": "kaixuan-road-district",
+    "name_zh": "凯旋路街区",
+    "name_en": "Kaixuan Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通干道、历史街区与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "changning-road-district",
+    "name_zh": "长宁路街区",
+    "name_en": "Changning Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通、商业与苏州河沿线社区空间",
+    "historical_names": []
+  },
+  {
+    "id": "xianxia-road-district",
+    "name_zh": "仙霞路街区",
+    "name_en": "Xianxia Road District",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、居住与社区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "columbia-circle",
+    "name_zh": "上生·新所",
+    "name_en": "Shanghai Columbia Circle",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史建筑、文创商业与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "changning-district-library",
+    "name_zh": "长宁区图书馆",
+    "name_en": "Changning District Library",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "公共阅读、地方文献与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "soong-ching-ling-mausoleum",
+    "name_zh": "宋庆龄陵园",
+    "name_en": "Soong Ching-ling Mausoleum",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纪念园区与公共文化空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-dance-center",
+    "name_zh": "上海国际舞蹈中心",
+    "name_en": "Shanghai International Dance Center",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "舞蹈演出、艺术教育与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-film-art-center",
+    "name_zh": "上海影城",
+    "name_en": "Shanghai Film Art Center",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史电影院与城市文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "tianshan-park",
+    "name_zh": "天山公园",
+    "name_en": "Tianshan Park",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、生态与社区公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "north-shaanxi-road-district",
+    "name_zh": "陕西北路街区",
+    "name_en": "North Shaanxi Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史建筑、街区生活与城市文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "weihai-road-district",
+    "name_zh": "威海路街区",
+    "name_en": "Weihai Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、历史建筑与社区日常生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "tongren-road-district",
+    "name_zh": "铜仁路街区",
+    "name_en": "Tongren Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、商业与街区生活",
+    "historical_names": []
+  },
+  {
+    "id": "jiangning-road-district",
+    "name_zh": "江宁路街区",
+    "name_en": "Jiangning Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通、商业与社区生活街区",
+    "historical_names": []
+  },
+  {
+    "id": "changping-road-district",
+    "name_zh": "昌平路街区",
+    "name_en": "Changping Road District",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史道路、商业更新与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-exhibition-center",
+    "name_zh": "上海展览中心",
+    "name_en": "Shanghai Exhibition Center",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史展览建筑、展览与城市公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "mao-zedong-former-residence-shanghai",
+    "name_zh": "上海毛泽东旧居陈列馆",
+    "name_en": "Mao Zedong’s Former Residence in Shanghai",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史人物故居与纪念展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-zhangyuan",
+    "name_zh": "上海张园",
+    "name_en": "Shanghai Zhangyuan",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "石库门建筑群、历史街区与当代公共生活",
+    "historical_names": []
+  },
+  {
+    "id": "second-cpc-national-congress-site",
+    "name_zh": "中共二大会址纪念馆",
+    "name_en": "Memorial Hall of the Second National Congress of the Communist Party of China",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "革命历史纪念与公共文化空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "jingan-sculpture-park",
+    "name_zh": "静安雕塑公园",
+    "name_en": "Jing’an Sculpture Park",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、雕塑艺术与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-oil-painting-sculpture-institute-museum",
+    "name_zh": "上海油画雕塑院美术馆",
+    "name_en": "Shanghai Oil Painting and Sculpture Institute Art Museum",
+    "district": "changning",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "油画、雕塑展示与公共文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "majestic-theatre",
+    "name_zh": "美琪大戏院",
+    "name_en": "Majestic Theatre",
+    "district": "jingan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史影剧院与表演艺术空间，演出安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "changshou-road-putuo",
+    "name_zh": "长寿路街区（普陀段）",
+    "name_en": "Changshou Road District, Putuo",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、居住与社区生活并存的城区干道",
+    "historical_names": []
+  },
+  {
+    "id": "jiangning-road-putuo",
+    "name_zh": "江宁路街区（普陀段）",
+    "name_en": "Jiangning Road District, Putuo",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "跨苏州河连接工业遗产、交通与社区生活",
+    "historical_names": []
+  },
+  {
+    "id": "zhongshan-north-road-putuo",
+    "name_zh": "中山北路街区（普陀段）",
+    "name_en": "North Zhongshan Road District, Putuo",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通、商业与居住空间并存的城区干道",
+    "historical_names": []
+  },
+  {
+    "id": "yichuan-area",
+    "name_zh": "宜川地区",
+    "name_en": "Yichuan Area",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工人住宅、社区服务与邻里日常空间",
+    "historical_names": []
+  },
+  {
+    "id": "ganquan-road-district",
+    "name_zh": "甘泉路街区",
+    "name_en": "Ganquan Road District",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "住宅、教育与社区生活并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "changfeng-park",
+    "name_zh": "长风公园",
+    "name_en": "Changfeng Park",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、湖泊景观与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "tian-an-1000-trees",
+    "name_zh": "天安千树",
+    "name_en": "Tian An 1000 Trees",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "商业、公共空间与建筑景观复合的街区",
+    "historical_names": []
+  },
+  {
+    "id": "chuangxiang-tower",
+    "name_zh": "创享塔",
+    "name_en": "The Bridge",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "百年工业建筑转用的创意与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-mint-museum",
+    "name_zh": "上海造币博物馆",
+    "name_en": "Shanghai Mint Museum",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "造币工艺与货币文化展示空间，参观安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "huxi-mosque",
+    "name_zh": "沪西清真寺",
+    "name_en": "Huxi Mosque",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与周边社区环境并存，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "zhenru-park",
+    "name_zh": "真如公园",
+    "name_en": "Zhenru Park",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公共绿地与社区休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "banma-suhe-park",
+    "name_zh": "半马苏河公园",
+    "name_en": "Banma Suhe Park",
+    "district": "putuo",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "苏州河沿线串联工业记忆与生态景观的滨水公园",
+    "historical_names": []
+  },
+  {
+    "id": "sweet-love-road",
+    "name_zh": "甜爱路",
+    "name_en": "Sweet Love Road",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "邻近鲁迅公园的历史街道与城市漫步空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanyin-road-historic-district",
+    "name_zh": "山阴路历史文化风貌区",
+    "name_en": "Shanyin Road Historic District",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "近代住宅、里弄肌理与社区生活并存的历史风貌区",
+    "historical_names": []
+  },
+  {
+    "id": "linyang-road-district",
+    "name_zh": "溧阳路街区",
+    "name_en": "Linyang Road District",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史住宅、文化名人与街区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "north-sichuan-road-district",
+    "name_zh": "四川北路街区",
+    "name_en": "North Sichuan Road District",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "商业、历史建筑与社区生活并存的街道",
+    "historical_names": []
+  },
+  {
+    "id": "north-suzhou-road-riverside-walk",
+    "name_zh": "北苏州路滨河步道",
+    "name_en": "North Suzhou Road Riverside Walk",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "苏州河北岸连接历史建筑与公共休闲的滨水步道",
+    "historical_names": []
+  },
+  {
+    "id": "broadway-mansions",
+    "name_zh": "上海大厦",
+    "name_en": "Broadway Mansions",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史酒店建筑与北外滩滨水空间",
+    "historical_names": []
+  },
+  {
+    "id": "astor-house-hotel",
+    "name_zh": "浦江饭店",
+    "name_en": "Astor House Hotel",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "近代酒店建筑与当代住宿、文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "left-wing-writers-site-memorial",
+    "name_zh": "中国左翼作家联盟成立大会会址纪念馆",
+    "name_en": "Site of the Founding Congress of the League of Left-Wing Writers",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "左翼文化运动历史与公共纪念展示空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "zhao-shiyan-former-residence",
+    "name_zh": "赵世炎旧居",
+    "name_en": "Zhao Shiyan Former Residence",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "革命历史纪念与城市文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "libai-martyr-former-residence",
+    "name_zh": "李白烈士故居",
+    "name_en": "Li Bai Martyr Former Residence",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人物纪念与革命历史展示空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "fourth-national-congress-memorial",
+    "name_zh": "中共四大纪念馆",
+    "name_en": "Memorial Hall of the Fourth National Congress of the CPC",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "党史纪念与公共文化展示空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "xiahai-temple",
+    "name_zh": "下海庙",
+    "name_en": "Xiahai Temple",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与社区环境并存，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "heping-park",
+    "name_zh": "和平公园",
+    "name_en": "Heping Park",
+    "district": "hongkou",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、生态景观与社区公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangshupu-road-district",
+    "name_zh": "杨树浦路街区",
+    "name_en": "Yangshupu Road District",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业遗产、滨水更新与社区生活并存的街道",
+    "historical_names": []
+  },
+  {
+    "id": "qinhuangdao-road-wharf",
+    "name_zh": "秦皇岛路码头",
+    "name_en": "Qinhuangdao Road Wharf",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨水工业遗产、游船与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangshupu-power-plant-heritage-park",
+    "name_zh": "杨树浦电厂遗迹公园",
+    "name_en": "Yangshupu Power Plant Heritage Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "电厂工业遗存转用的滨水公园与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-fashion-center",
+    "name_zh": "上海国际时尚中心",
+    "name_en": "Shanghai International Fashion Center",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纺织工业遗产转用的时尚、商业与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "kongjiang-road-district",
+    "name_zh": "控江路街区",
+    "name_en": "Kongjiang Road District",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "住宅、商业与社区服务并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "changbai-new-village",
+    "name_zh": "长白新村",
+    "name_en": "Changbai New Village",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工人住宅、社区生活与城市居住史空间",
+    "historical_names": []
+  },
+  {
+    "id": "tongji-new-village",
+    "name_zh": "同济新村",
+    "name_en": "Tongji New Village",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高校社区、历史住宅与邻里生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-university-of-sport",
+    "name_zh": "上海体育大学",
+    "name_en": "Shanghai University of Sport",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "体育高等教育、校园文化与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "usst-historic-campus",
+    "name_zh": "上海理工大学历史校园",
+    "name_en": "Historic Campus of the University of Shanghai for Science and Technology",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "近代大学校园建筑、高等教育与社区空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "huangxing-park",
+    "name_zh": "黄兴公园",
+    "name_en": "Huangxing Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公园、生态景观与居民休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "gongqing-forest-park",
+    "name_zh": "共青森林公园",
+    "name_en": "Gongqing Forest Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "森林、生态与城市公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangpu-park",
+    "name_zh": "杨浦公园",
+    "name_en": "Yangpu Park",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市公共绿地与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "fuxing-island",
+    "name_zh": "复兴岛",
+    "name_en": "Fuxing Island",
+    "district": "yangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "黄浦江内陆岛屿，保留船厂遗迹并承载公共文化活动",
+    "historical_names": []
+  },
+  {
+    "id": "qiantan-area",
+    "name_zh": "前滩地区",
+    "name_en": "Qiantan Area",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水公共空间、商务与社区并存的当代城区",
+    "historical_names": []
+  },
+  {
+    "id": "world-expo-culture-park",
+    "name_zh": "世博文化公园",
+    "name_en": "World Expo Culture Park",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "世博片区更新形成的城市公园与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-greenhouse-garden",
+    "name_zh": "上海温室花园",
+    "name_en": "Shanghai Greenhouse Garden",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "植物展示、温室建筑与公共参观空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "lujiazui-central-green-space",
+    "name_zh": "陆家嘴中心绿地",
+    "name_en": "Lujiazui Central Green Space",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "高密度商务区中的城市公园与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "aurora-museum",
+    "name_zh": "震旦博物馆",
+    "name_en": "Aurora Museum",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "艺术收藏、展示与公共文化空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "chuansha-old-street",
+    "name_zh": "川沙老街",
+    "name_en": "Chuansha Old Street",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史镇区、传统建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xindong-ancient-town",
+    "name_zh": "新场古镇",
+    "name_en": "Xindong Ancient Town",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、水乡街巷与当代社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "zhaojialiao-ancient-town",
+    "name_zh": "召稼楼古镇",
+    "name_en": "Zhaojialiao Ancient Town",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "江南历史聚落与街区更新空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "gaoqiao-ancient-town",
+    "name_zh": "高桥古镇",
+    "name_en": "Gaoqiao Ancient Town, Pudong",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、传统民居与地方工艺空间",
+    "historical_names": []
+  },
+  {
+    "id": "minsheng-wharf-80000-ton-silos",
+    "name_zh": "民生码头八万吨筒仓",
+    "name_en": "80,000-Ton Grain Silos at Minsheng Wharf",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "港口仓储工业遗产与艺术展览空间，开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "shipyard-1862",
+    "name_zh": "船厂1862",
+    "name_en": "Shipyard 1862",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "造船工业遗产转用的艺术、演艺与商业空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhangjiang-ai-island",
+    "name_zh": "张江人工智能岛",
+    "name_en": "Zhangjiang AI Island",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "人工智能产业、研发办公与园区公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-jiangchuan-road",
+    "name_zh": "江川路街区",
+    "name_en": "Jiangchuan Road District",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "工业记忆、居住与社区生活并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-humin-road",
+    "name_zh": "沪闵路街区",
+    "name_en": "Humin Road District",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "交通干道、商业与社区生活并存的街区",
+    "historical_names": []
+  },
+  {
+    "id": "qibao-temple",
+    "name_zh": "七宝教寺",
+    "name_en": "Qibao Temple",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与七宝古镇商业空间相邻",
+    "historical_names": []
+  },
+  {
+    "id": "guten-garden",
+    "name_zh": "古藤园",
+    "name_en": "Ancient Wisteria Garden",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以古紫藤和地方园林景观为特色的公共园林",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-sports-park",
+    "name_zh": "闵行体育公园",
+    "name_en": "Minhang Sports Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "体育、健身与城市生态休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "minhang-culture-park",
+    "name_zh": "闵行文化公园",
+    "name_en": "Minhang Culture Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "城市绿地、公共文化与社区休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhaojialou-ancient-town",
+    "name_zh": "召稼楼古镇",
+    "name_en": "Zhaojialou Ancient Town",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "保存传统街巷与水乡格局的历史镇区",
+    "historical_names": []
+  },
+  {
+    "id": "pujiang-country-park",
+    "name_zh": "浦江郊野公园",
+    "name_en": "Pujiang Country Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "郊野林地、水系与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "hanxiang-water-garden",
+    "name_zh": "韩湘水博园",
+    "name_en": "Hanxiang Water Garden",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以古桥、古树和水文化为主题的园林",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-jiao-tong-minhang-campus",
+    "name_zh": "上海交通大学闵行校区",
+    "name_en": "Shanghai Jiao Tong University Minhang Campus",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、校园建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "ecnu-minhang-campus",
+    "name_zh": "华东师范大学闵行校区",
+    "name_en": "East China Normal University Minhang Campus",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、校园建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "zizhu-national-hi-tech-industrial-park",
+    "name_zh": "紫竹国家高新技术产业开发区",
+    "name_en": "Zizhu National Hi-Tech Industrial Park",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高新技术产业、研发与城市发展空间",
+    "historical_names": []
+  },
+  {
+    "id": "maqiao-culture-exhibition-hall",
+    "name_zh": "马桥文化展示馆",
+    "name_en": "Maqiao Culture Exhibition Hall",
+    "district": "minhang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "展示马桥古文化与地方史前文明的专题场馆",
+    "historical_names": []
+  },
+  {
+    "id": "songhu-war-resistance-memorial",
+    "name_zh": "淞沪抗战纪念馆",
+    "name_en": "Songhu War of Resistance Memorial Hall",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "淞沪抗战历史与城市记忆展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-liberation-memorial",
+    "name_zh": "上海解放纪念馆",
+    "name_en": "Shanghai Liberation Memorial Hall",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "纪念上海解放战役的历史展馆",
+    "historical_names": []
+  },
+  {
+    "id": "linjiang-park",
+    "name_zh": "临江公园",
+    "name_en": "Linjiang Park",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨江公共绿地与历史纪念空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "wusong-battery-memorial-square",
+    "name_zh": "吴淞炮台纪念广场",
+    "name_en": "Wusong Battery Memorial Square",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨江历史纪念与公共活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "luodian-ancient-town",
+    "name_zh": "罗店古镇",
+    "name_en": "Luodian Ancient Town",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、传统商贸与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "baoshan-temple",
+    "name_zh": "宝山寺",
+    "name_en": "Baoshan Temple",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与罗店镇社区环境相邻",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-glass-museum",
+    "name_zh": "上海玻璃博物馆",
+    "name_en": "Shanghai Museum of Glass",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "工业遗产转用的玻璃艺术与设计展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-baoshan-international-folk-art-museum",
+    "name_zh": "上海宝山国际民间艺术博览馆",
+    "name_en": "Shanghai Baoshan International Folk Art Museum",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "民间艺术、民俗文化与公共文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-university-baoshan-campus",
+    "name_zh": "上海大学宝山校区",
+    "name_en": "Shanghai University Baoshan Campus",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "高等教育、校园建筑与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "meilan-lake",
+    "name_zh": "美兰湖",
+    "name_en": "Meilan Lake",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "湖泊、生态绿地与罗店新镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "bandao-1919-creative-park",
+    "name_zh": "半岛1919文创园",
+    "name_en": "Bandao 1919 Creative Park",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "纺织工业遗产转用的文创与公共文化园区",
+    "historical_names": []
+  },
+  {
+    "id": "wusong-innovation-city",
+    "name_zh": "吴淞创新城",
+    "name_en": "Wusong Innovation City",
+    "district": "baoshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业区更新、科创产业与滨水城市空间",
+    "historical_names": []
+  },
+  {
+    "id": "guyi-garden",
+    "name_zh": "古猗园",
+    "name_en": "Gu Yi Garden",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林、竹文化与公共参观空间",
+    "historical_names": []
+  },
+  {
+    "id": "nanxiang-temple-brick-pagodas",
+    "name_zh": "南翔寺砖塔",
+    "name_en": "Nanxiang Temple Brick Pagodas",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史砖塔与南翔寺山门遗址相邻",
+    "historical_names": []
+  },
+  {
+    "id": "qiuxia-garden",
+    "name_zh": "秋霞圃",
+    "name_en": "Qiuxia Garden",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "明代园林遗存与古城文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "huilongtan-park",
+    "name_zh": "汇龙潭公园",
+    "name_en": "Huilongtan Park",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林、城市公园与社区休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-wisteria-garden",
+    "name_zh": "嘉定紫藤园",
+    "name_en": "Jiading Wisteria Garden",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以紫藤观赏和地方文化为特色的园林",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-moat-trail",
+    "name_zh": "嘉定环城河步道",
+    "name_en": "Jiading City Moat Trail",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿古城护城河设置的环城公共步道",
+    "historical_names": []
+  },
+  {
+    "id": "lu-yanshao-art-museum",
+    "name_zh": "陆俨少艺术院",
+    "name_en": "Lu Yanshao Art Museum",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "书画艺术展示、研究与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiading-bamboo-carving-museum",
+    "name_zh": "嘉定竹刻博物馆",
+    "name_en": "Jiading Bamboo Carving Museum",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "嘉定竹刻收藏、展示与传承空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-poly-grand-theatre",
+    "name_zh": "上海保利大剧院",
+    "name_en": "Shanghai Poly Grand Theatre",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "表演艺术与嘉定新城公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-circuit",
+    "name_zh": "上海国际赛车场",
+    "name_en": "Shanghai International Circuit",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "赛车赛事、汽车文化与大型活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "jiabei-country-park",
+    "name_zh": "嘉北郊野公园",
+    "name_en": "Jiabei Country Park",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "郊野森林、水系与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "malu-grape-theme-park",
+    "name_zh": "马陆葡萄主题公园",
+    "name_en": "Malu Grape Theme Park",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "农业体验、葡萄种植与观光休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "huating-renjia",
+    "name_zh": "华亭人家",
+    "name_en": "Huating Renjia",
+    "district": "jiading",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业观光、乡村风貌与休闲体验空间",
+    "historical_names": []
+  },
+  {
+    "id": "liantang-ancient-town",
+    "name_zh": "练塘古镇",
+    "name_en": "Liantang Ancient Town",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、水乡风貌与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-grand-view-garden",
+    "name_zh": "上海大观园",
+    "name_en": "Shanghai Grand View Garden",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以古典文学主题造景的园林参观空间",
+    "historical_names": []
+  },
+  {
+    "id": "qushui-garden",
+    "name_zh": "曲水园",
+    "name_en": "Qushui Garden",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林与青浦老城公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "songze-site",
+    "name_zh": "崧泽遗址",
+    "name_en": "Songze Site",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "史前文化遗址与配套考古展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "fuquanshan-site",
+    "name_zh": "福泉山遗址",
+    "name_en": "Fuquanshan Site",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "古文化遗址、考古保护与展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "qinglong-town-site",
+    "name_zh": "青龙镇遗址",
+    "name_en": "Qinglong Town Site",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "唐宋港口市镇遗址与考古研究空间",
+    "historical_names": []
+  },
+  {
+    "id": "chen-yun-former-residence-qingpu-revolutionary-history-memorial",
+    "name_zh": "陈云故居暨青浦革命历史纪念馆",
+    "name_en": "Chen Yun’s Former Residence and Qingpu Revolutionary History Memorial Hall",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人物故居、革命历史与公共纪念展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-chinese-printing-museum",
+    "name_zh": "上海中华印刷博物馆",
+    "name_en": "Shanghai Chinese Printing Museum",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "印刷工业史与印刷文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "kezhi-garden",
+    "name_zh": "课植园",
+    "name_en": "Kezhi Garden",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "江南园林与朱家角历史文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "fangsheng-bridge",
+    "name_zh": "放生桥",
+    "name_en": "Fangsheng Bridge",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史石拱桥与水乡公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "oriental-land",
+    "name_zh": "东方绿舟",
+    "name_en": "Oriental Land",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨水生态、户外活动与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "taipu-river-qingpu-section",
+    "name_zh": "太浦河（青浦段）",
+    "name_en": "Taipu River, Qingpu Section",
+    "district": "qingpu",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "青浦段河道、生态与滨水公共空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-fangta-park",
+    "name_zh": "松江方塔园",
+    "name_en": "Fangta Park, Songjiang",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "以方塔及历史文物建筑为核心的园林与公共游览空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-zuibaichi-park",
+    "name_zh": "松江醉白池公园",
+    "name_en": "Zuibaichi Park, Songjiang",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "古典园林与城市公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "sheshan-national-forest-park",
+    "name_zh": "佘山国家森林公园",
+    "name_en": "Sheshan National Forest Park",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "山地森林、历史建筑与公共游览空间",
+    "historical_names": []
+  },
+  {
+    "id": "sheshan-basilica",
+    "name_zh": "佘山圣母大教堂",
+    "name_en": "Sheshan Basilica of Our Lady",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "佘山山地景观中的历史宗教建筑",
+    "historical_names": []
+  },
+  {
+    "id": "tianma-mountain",
+    "name_zh": "天马山",
+    "name_en": "Tianma Mountain",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "松江九峰之一，山体与历史塔迹并存",
+    "historical_names": []
+  },
+  {
+    "id": "xiaokun-mountain",
+    "name_zh": "小昆山",
+    "name_en": "Xiaokun Mountain",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "松江九峰之一，兼具自然景观与历史人文记忆",
+    "historical_names": []
+  },
+  {
+    "id": "thames-town",
+    "name_zh": "泰晤士小镇",
+    "name_en": "Thames Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "特色街区、居住与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "sijiang-town",
+    "name_zh": "泗泾镇",
+    "name_en": "Sijiang Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史镇区、水乡环境与当代社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "sijiang-xiatang-street",
+    "name_zh": "泗泾下塘街",
+    "name_en": "Xiatang Street, Sijiang",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿河历史街巷与地方生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "chedun-town",
+    "name_zh": "车墩镇",
+    "name_en": "Chedun Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "影视文化、历史聚落与郊区城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "shihudang-town",
+    "name_zh": "石湖荡镇",
+    "name_en": "Shihudang Town",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡聚落、农业与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "songjiang-tang-sutra-pillar",
+    "name_zh": "松江唐经幢",
+    "name_en": "Songjiang Tang Stone Sutra Pillar",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "唐代经幢遗存与城市历史记忆空间",
+    "historical_names": []
+  },
+  {
+    "id": "xia-yunyi-xia-wanchun-tombs",
+    "name_zh": "夏允彝夏完淳父子墓",
+    "name_en": "Xia Yunyi and Xia Wanchun Father-Son Tombs",
+    "district": "songjiang",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "小昆山历史人物纪念地与墓葬遗存",
+    "historical_names": []
+  },
+  {
+    "id": "fengjing-ancient-town",
+    "name_zh": "枫泾古镇",
+    "name_en": "Fengjing Ancient Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "江南水乡古镇、历史街区与旅游生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshanzui-fishing-village",
+    "name_zh": "金山嘴渔村",
+    "name_en": "Jinshanzui Fishing Village",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨海渔业聚落、海渔文化与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "zhangyan-old-street",
+    "name_zh": "张堰老街",
+    "name_en": "Zhangyan Old Street",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街巷、传统建筑与地方生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "tinglin-archaeological-site-park",
+    "name_zh": "亭林遗址公园",
+    "name_en": "Tinglin Archaeological Site Park",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "考古遗址展示、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "nanshe-memorial-hall",
+    "name_zh": "上海南社纪念馆",
+    "name_en": "Shanghai Nanshe Memorial Hall",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "依托历史宅邸的近代文化人物纪念与展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "langxia-country-park",
+    "name_zh": "廊下郊野公园",
+    "name_en": "Langxia Country Park",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "田园景观、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshan-three-islands-reserve",
+    "name_zh": "上海金山三岛海洋生态自然保护区",
+    "name_en": "Shanghai Jinshan Three Islands Marine Ecological Nature Reserve",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "近海岛屿与海洋生态保护区域，访问安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "zhangyan-park",
+    "name_zh": "张堰公园",
+    "name_en": "Zhangyan Park",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史园林与社区公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhujing-town",
+    "name_zh": "朱泾镇",
+    "name_en": "Zhujing Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、河道与城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "lvxiang-town",
+    "name_zh": "吕巷镇",
+    "name_en": "Lvxiang Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、水果种植与郊区社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "jinshanwei-town",
+    "name_zh": "金山卫镇",
+    "name_en": "Jinshanwei Town",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨海聚落、海防历史与当代城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "petrochemical-subdistrict",
+    "name_zh": "石化街道",
+    "name_en": "Petrochemical Subdistrict",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "工业发展、居住社区与城市生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "chinese-peasants-painting-village",
+    "name_zh": "中国农民画村",
+    "name_en": "Chinese Peasants' Painting Village",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农民画创作展示与乡村文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "bihai-jinsha",
+    "name_zh": "碧海金沙",
+    "name_en": "Bihai Jinsha Beach",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人工沙滩、海岸休闲与水上活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "haiwan-national-forest-park",
+    "name_zh": "上海海湾国家森林公园",
+    "name_en": "Shanghai Haiwan National Forest Park",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨海森林、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-fish-lake",
+    "name_zh": "上海之鱼",
+    "name_en": "Shanghai Fish Lake",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "城市湖泊、公共绿地与文化设施环绕的开放空间",
+    "historical_names": []
+  },
+  {
+    "id": "qingxi-old-street",
+    "name_zh": "青溪老街",
+    "name_en": "Qingxi Old Street",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿河历史街巷、乡土建筑与当代文化生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "zhuanghang-old-street",
+    "name_zh": "庄行老街",
+    "name_en": "Zhuanghang Old Street",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街巷、传统建筑与地方生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "huating-eastern-stone-seawall",
+    "name_zh": "华亭东石塘",
+    "name_en": "Huating Eastern Stone Seawall",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史海防工程遗存与滨海环境",
+    "historical_names": []
+  },
+  {
+    "id": "situan-town",
+    "name_zh": "四团镇",
+    "name_en": "Situan Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、农业与郊区城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhelin-town",
+    "name_zh": "柘林镇",
+    "name_en": "Zhelin Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨海聚落、历史海塘与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "jinhui-town",
+    "name_zh": "金汇镇",
+    "name_en": "Jinhui Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡环境、农业与城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengpu-subdistrict",
+    "name_zh": "奉浦街道",
+    "name_en": "Fengpu Subdistrict",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "产业、居住与社区公共生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "nine-trees-future-art-center",
+    "name_zh": "九棵树（上海）未来艺术中心",
+    "name_en": "Nine Trees Future Art Centre",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "林地环境中的表演艺术与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "wufang-village",
+    "name_zh": "吴房村",
+    "name_en": "Wufang Village",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "乡村聚落、田园景观与艺术文化空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "xisha-wetland-park",
+    "name_zh": "崇明西沙湿地公园",
+    "name_en": "Chongming Xisha Wetland Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "潮滩湿地、滩涂林地与生态游览空间",
+    "historical_names": []
+  },
+  {
+    "id": "mingzhu-lake-park",
+    "name_zh": "崇明明珠湖公园",
+    "name_en": "Chongming Mingzhu Lake Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "湖泊景观、森林生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "changxing-island-country-park",
+    "name_zh": "长兴岛郊野公园",
+    "name_en": "Changxing Island Country Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "岛屿郊野、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "yingzhou-park",
+    "name_zh": "瀛洲公园",
+    "name_en": "Yingzhou Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨江城市公园与社区公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-confucian-temple",
+    "name_zh": "崇明学宫",
+    "name_en": "Chongming Confucian Temple",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史文教建筑群与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shouan-temple",
+    "name_zh": "寿安寺",
+    "name_en": "Shouan Temple",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与岛屿文化记忆空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-hanshan-temple",
+    "name_zh": "崇明寒山寺",
+    "name_en": "Chongming Hanshan Temple",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与滨江文化景观",
+    "historical_names": []
+  },
+  {
+    "id": "baozhen-town",
+    "name_zh": "堡镇",
+    "name_en": "Baozhen Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "岛屿历史镇区、河道与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "miaozhen-town",
+    "name_zh": "庙镇",
+    "name_en": "Miaozhen Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "传统聚落、田园与岛屿社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xinhe-town",
+    "name_zh": "新河镇",
+    "name_en": "Xinhe Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、手工业传统与城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "shuxin-town",
+    "name_zh": "竖新镇",
+    "name_en": "Shuxin Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与岛屿社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "chenjia-town",
+    "name_zh": "陈家镇",
+    "name_en": "Chenjia Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "东部岛屿聚落、生态与城镇发展空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "huangpu-river",
+    "name_zh": "黄浦江",
+    "name_en": "Huangpu River",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "贯穿上海多个城区，连接太湖流域来水与长江口",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-river-estuary",
+    "name_zh": "长江口",
+    "name_en": "Yangtze River Estuary",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江入海区域，水道、岛屿、湿地与港口交织",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-north-branch",
+    "name_zh": "长江北支",
+    "name_en": "Yangtze River North Branch",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接长江口与江苏沿岸的重要水道，具有显著的沪苏联系",
+    "historical_names": []
+  },
+  {
+    "id": "hangzhou-bay",
+    "name_zh": "杭州湾",
+    "name_en": "Hangzhou Bay",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "上海南部的海湾水域，联系沿岸城镇、海岸生态与区域航运",
+    "historical_names": []
+  },
+  {
+    "id": "dianshan-lake-water-system",
+    "name_zh": "淀山湖水系",
+    "name_en": "Dianshan Lake Water System",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由湖荡与相连河道构成，横跨沪苏边界并连接上海西部水乡",
+    "historical_names": []
+  },
+  {
+    "id": "yuan-dang",
+    "name_zh": "元荡",
+    "name_en": "Yuan Dang Lake",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "位于沪苏交界，是长三角一体化区域内的重要跨界湖泊",
+    "historical_names": []
+  },
+  {
+    "id": "taipu-river",
+    "name_zh": "太浦河",
+    "name_en": "Taipu River",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接江苏与上海，承泄太湖流域来水并服务跨界防洪",
+    "historical_names": []
+  },
+  {
+    "id": "yuanxiejing-river",
+    "name_zh": "圆泄泾",
+    "name_en": "Yuanxiejing River",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "黄浦江上游重要源流，连接金山、松江及青浦方向的水系",
+    "historical_names": []
+  },
+  {
+    "id": "damao-gang",
+    "name_zh": "大泖港",
+    "name_en": "Damao Gang",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "黄浦江上游重要支流，流经金山与松江并承接浙北来水",
+    "historical_names": []
+  },
+  {
+    "id": "dianpu-river",
+    "name_zh": "淀浦河",
+    "name_en": "Dianpu River",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接淀山湖水系与黄浦江，贯穿青浦、松江、闵行和徐汇",
+    "historical_names": []
+  },
+  {
+    "id": "waibaidu-bridge",
+    "name_zh": "外白渡桥",
+    "name_en": "Waibaidu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨越苏州河与黄浦江交汇处，连接两岸历史街区",
+    "historical_names": []
+  },
+  {
+    "id": "zhapu-road-bridge",
+    "name_zh": "乍浦路桥",
+    "name_en": "Zhapu Road Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨苏州河的交通桥梁，连接虹口与黄浦两岸街区",
+    "historical_names": []
+  },
+  {
+    "id": "sichuan-road-bridge",
+    "name_zh": "四川路桥",
+    "name_en": "Sichuan Road Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨苏州河的交通桥梁，连接虹口与黄浦两岸街区",
+    "historical_names": []
+  },
+  {
+    "id": "zhejiang-road-bridge",
+    "name_zh": "浙江路桥",
+    "name_en": "Zhejiang Road Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "跨苏州河的历史桥梁，连接虹口与黄浦两岸街区",
+    "historical_names": []
+  },
+  {
+    "id": "nanpu-bridge",
+    "name_zh": "南浦大桥",
+    "name_en": "Nanpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接黄浦与浦东的跨江桥梁，承担城市快速路交通",
+    "historical_names": []
+  },
+  {
+    "id": "yangpu-bridge",
+    "name_zh": "杨浦大桥",
+    "name_en": "Yangpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接杨浦与浦东的跨江桥梁，兼具交通和城市景观功能",
+    "historical_names": []
+  },
+  {
+    "id": "lupu-bridge",
+    "name_zh": "卢浦大桥",
+    "name_en": "Lupu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接黄浦与浦东的拱桥，是中心城区重要跨江交通节点",
+    "historical_names": []
+  },
+  {
+    "id": "xupu-bridge",
+    "name_zh": "徐浦大桥",
+    "name_en": "Xupu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "上海南部跨黄浦江桥梁，连接浦西与浦东",
+    "historical_names": []
+  },
+  {
+    "id": "minpu-bridge",
+    "name_zh": "闵浦大桥",
+    "name_en": "Minpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接闵行与浦东的跨江桥梁，服务南部城区交通",
+    "historical_names": []
+  },
+  {
+    "id": "songpu-bridge",
+    "name_zh": "松浦大桥",
+    "name_en": "Songpu Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接闵行与浦东的早期跨江桥梁，记录上海跨江交通发展",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-yangtze-river-bridge",
+    "name_zh": "上海长江大桥",
+    "name_en": "Shanghai Yangtze River Bridge",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接浦东与崇明的跨长江大桥，承担越江交通与区域联系",
+    "historical_names": []
+  },
+  {
+    "id": "chongqi-bridge",
+    "name_zh": "崇启大桥",
+    "name_en": "Chongqi Bridge",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "连接崇明与江苏启东的跨长江大桥，强化沪苏联系",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-ring-expressway",
+    "name_zh": "上海绕城高速（G1503）",
+    "name_en": "Shanghai Ring Expressway (G1503)",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "环绕上海多个城区与郊区，承担跨区公路交通和物流联系",
+    "historical_names": []
+  },
+  {
+    "id": "outer-ring-expressway",
+    "name_zh": "上海外环高速（S20）",
+    "name_en": "Shanghai Outer Ring Expressway (S20)",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "贯穿中心城区外围，连接多个行政区与越江通道",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-kunming-expressway",
+    "name_zh": "沪昆高速（G60）",
+    "name_en": "Shanghai-Kunming Expressway (G60)",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "从上海向西南延伸的国家高速公路走廊，连接长三角与内陆地区",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-chongqing-expressway",
+    "name_zh": "沪渝高速（G50）",
+    "name_en": "Shanghai-Chongqing Expressway (G50)",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海与长江中上游地区的国家高速公路走廊",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-nanjing-intercity-railway",
+    "name_zh": "沪宁城际铁路",
+    "name_en": "Shanghai-Nanjing Intercity Railway",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海与江苏沿线城市的城际铁路走廊，服务跨区域通勤",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-hangzhou-railway",
+    "name_zh": "沪杭铁路",
+    "name_en": "Shanghai-Hangzhou Railway",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海与杭州的传统铁路通道，构成沪浙重要交通联系",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-suzhou-huzhou-high-speed-railway",
+    "name_zh": "沪苏湖高速铁路",
+    "name_en": "Shanghai-Suzhou-Huzhou High-Speed Railway",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接上海、苏州与湖州的高速铁路，强化长三角西南部联系",
+    "historical_names": []
+  },
+  {
+    "id": "hongqiao-integrated-transport-hub",
+    "name_zh": "上海虹桥综合交通枢纽",
+    "name_en": "Shanghai Hongqiao Integrated Transport Hub",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "集航空、铁路、城市轨道交通和道路客运于一体的综合枢纽",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-metro-network",
+    "name_zh": "上海轨道交通网络",
+    "name_en": "Shanghai Rail Transit Network",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由多条城市轨道交通线路组成，承担跨区通勤与公共出行",
+    "historical_names": []
+  },
+  {
+    "id": "huangpu-river-ferry-routes",
+    "name_zh": "黄浦江轮渡航线",
+    "name_en": "Huangpu River Ferry Routes",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "连接黄浦江两岸的公共客运航线，延续城市水上交通",
+    "historical_names": []
+  },
+  {
+    "id": "jiuduansha-wetland-reserve",
+    "name_zh": "上海九段沙湿地国家级自然保护区",
+    "name_en": "Shanghai Jiuduansha Wetland National Nature Reserve",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口新生沙洲与湿地保护区，具有重要生态屏障作用",
+    "historical_names": []
+  },
+  {
+    "id": "nanhui-dongtan",
+    "name_zh": "南汇东滩",
+    "name_en": "Nanhui Dongtan",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口南岸的潮滩与湿地，兼具生态、防洪和围垦历史",
+    "historical_names": []
+  },
+  {
+    "id": "qingcaosha",
+    "name_zh": "青草沙",
+    "name_en": "Qingcaosha",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口沙洲与饮用水水源保护区，承担城市供水功能",
+    "historical_names": []
+  },
+  {
+    "id": "yangshan-islands",
+    "name_zh": "洋山列岛",
+    "name_en": "Yangshan Islands",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "杭州湾口外的岛群，与深水港建设和区域航运密切相关",
+    "historical_names": []
+  },
+  {
+    "id": "north-hangzhou-bay-wetlands",
+    "name_zh": "杭州湾北岸湿地",
+    "name_en": "North Hangzhou Bay Wetlands",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿金山与奉贤海岸分布的潮滩、湿地和防护空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-north-branch-wetlands",
+    "name_zh": "长江北支湿地",
+    "name_en": "Yangtze North Branch Wetlands",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江北支沿岸的潮滩与湿地，是沪苏交界的生态联系空间",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-estuary-island-group",
+    "name_zh": "长江口岛屿群",
+    "name_en": "Yangtze Estuary Island Group",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由冲积岛与沙洲组成，连接江海航道和沿岸聚落",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-country-park-network",
+    "name_zh": "上海郊野公园体系",
+    "name_en": "Shanghai Country Park Network",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "分布于多个郊区的公园网络，兼具生态、休闲与农业景观",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-greenway-network",
+    "name_zh": "上海绿道网络",
+    "name_en": "Shanghai Greenway Network",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由滨水、公园和城市绿道组成的跨区公共慢行网络",
+    "historical_names": []
+  },
+  {
+    "id": "sheshan-island",
+    "name_zh": "佘山岛",
+    "name_en": "Sheshan Island",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "长江口外的岩岛，具有海防与航运地理意义",
+    "historical_names": []
+  },
+  {
+    "id": "g60-science-innovation-corridor",
+    "name_zh": "长三角G60科创走廊",
+    "name_en": "Yangtze River Delta G60 Science and Innovation Corridor",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿G60交通走廊布局的跨区域科技创新与产业协作带",
+    "historical_names": []
+  },
+  {
+    "id": "hongqiao-international-open-hub",
+    "name_zh": "虹桥国际开放枢纽",
+    "name_en": "Hongqiao International Open Hub",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "以虹桥为核心、联动沪苏浙多地的开放合作与综合交通区域",
+    "historical_names": []
+  },
+  {
+    "id": "yangtze-river-delta-ecological-green-demonstration-area",
+    "name_zh": "长三角生态绿色一体化发展示范区",
+    "name_en": "Yangtze River Delta Ecological Green Integration Demonstration Zone",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "涵盖上海青浦、江苏吴江与浙江嘉善的跨省域一体化区域",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-international-shipping-center",
+    "name_zh": "上海国际航运中心",
+    "name_en": "Shanghai International Shipping Center",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "由港口、航道、航运服务和城市滨水空间构成的综合区域",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-nanjing-industrial-innovation-belt",
+    "name_zh": "沿沪宁产业创新带",
+    "name_en": "Shanghai-Nanjing Industrial Innovation Belt",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿沪宁交通走廊展开的跨省市产业协作与创新区域",
+    "historical_names": []
+  },
+  {
+    "id": "suzhou-creek-industrial-heritage-corridor",
+    "name_zh": "苏州河工业遗产带",
+    "name_en": "Suzhou Creek Industrial Heritage Belt",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "沿岸仓库、工厂与里弄遗产构成跨区工业文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "huangpu-river-industrial-heritage-corridor",
+    "name_zh": "黄浦江工业遗产走廊",
+    "name_en": "Huangpu River Industrial Heritage Corridor",
+    "district": "cross-city",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿江码头、工厂与仓库遗产连接多个城区的工业记忆",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-zhejiang-border-water-town-region",
+    "name_zh": "沪浙边界水乡历史区域",
+    "name_en": "Shanghai-Zhejiang Border Water Town Region",
+    "district": "regional",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "金山、奉贤与浙江北部相连的水乡聚落、河网和农耕区域",
+    "historical_names": []
+  },
+  {
+    "id": "rose-villas-fuxing-west-road",
+    "name_zh": "玫瑰别墅",
+    "name_en": "Rose Villas",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "复兴西路44号的历史花园住宅公寓，1941年竣工；以外观观察为主，开放与内部状态以当期公告为准",
+    "historical_names": []
+  },
+  {
+    "id": "xujiahui-origin",
+    "name_zh": "徐家汇源",
+    "name_en": "Xujiahui Origin",
+    "district": "xuhui",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "以观象台、天主堂、藏书楼等历史建筑为节点的文旅片区；场馆开放与活动安排以当期公告为准",
+    "historical_names": []
+  },
+  {
+    "id": "waitanyuan",
+    "name_zh": "外滩源",
+    "name_en": "Waitanyuan (Bund Origin)",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "外滩北端、苏州河入黄浦江口一带的历史建筑群与滨水区域；开放状态以当期公告为准",
+    "historical_names": []
+  },
+  {
+    "id": "huangpu-theater",
+    "name_zh": "黄浦剧场",
+    "name_en": "Huangpu Theatre",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "黄浦区历史剧场类文化场所；演出与开放安排行前核实",
+    "historical_names": []
+  },
+  {
+    "id": "nanmatou-wharf",
+    "name_zh": "南码头渡口",
+    "name_en": "Nanmatou Ferry Wharf",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "约17世纪中叶形成的黄浦江渡口；渡口功能与开放状态以当期公告为准",
+    "historical_names": []
+  },
+  {
+    "id": "nanmatou-road",
+    "name_zh": "南码头路",
+    "name_en": "Nanmatou Road",
+    "district": "pudong",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "1948年修筑，以南码头渡口命名",
+    "historical_names": []
+  },
+  {
+    "id": "huangpu-waterfront",
+    "name_zh": "黄浦滨江",
+    "name_en": "Huangpu Waterfront",
+    "district": "huangpu",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "黄浦江畔公共岸线与滨水开放空间；开放段与管制情况以当期公告为准",
+    "historical_names": []
+  }
+]

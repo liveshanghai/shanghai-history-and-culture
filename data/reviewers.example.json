@@ -1,0 +1,9 @@
+[
+  {
+    "id": "example-reviewer",
+    "name": "Example Reviewer",
+    "role": "Editor",
+    "languages": ["zh", "en"],
+    "active": false
+  }
+]

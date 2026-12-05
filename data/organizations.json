@@ -1,0 +1,44 @@
+[
+  {
+    "id": "shanghai-local-gazetteers-office",
+    "name_zh": "上海市地方志办公室",
+    "name_en": "Shanghai Local Gazetteers Office",
+    "type": "公共文化机构",
+    "source_id": "src-shanghai-local-gazetteers"
+  },
+  {
+    "id": "shanghai-municipal-archives",
+    "name_zh": "上海市档案馆",
+    "name_en": "Shanghai Municipal Archives",
+    "type": "档案机构",
+    "source_id": "src-shanghai-municipal-archives"
+  },
+  {
+    "id": "shanghai-history-museum",
+    "name_zh": "上海市历史博物馆",
+    "name_en": "Shanghai History Museum",
+    "type": "博物馆",
+    "source_id": "src-shanghai-history-museum"
+  },
+  {
+    "id": "shanghai-museum",
+    "name_zh": "上海博物馆",
+    "name_en": "Shanghai Museum",
+    "type": "博物馆",
+    "source_id": "src-shanghai-museum"
+  },
+  {
+    "id": "shanghai-library",
+    "name_zh": "上海图书馆",
+    "name_en": "Shanghai Library",
+    "type": "图书馆",
+    "source_id": "src-shanghai-library"
+  },
+  {
+    "id": "shanghai-planning-bureau",
+    "name_zh": "上海市规划和自然资源局",
+    "name_en": "Shanghai Municipal Planning and Natural Resources Bureau",
+    "type": "政府机构",
+    "source_id": "src-shanghai-planning"
+  }
+]

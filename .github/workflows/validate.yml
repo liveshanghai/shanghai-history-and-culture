@@ -1,0 +1,50 @@
+name: Validate content
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate Markdown content
+        run: npm run check
+
+      - name: Test citation quality gate
+        run: npm run citations:test
+
+      - name: Generate coverage report
+        run: npm run coverage
+
+      - name: Build search index
+        run: npm run index
+
+      - name: Build review queue
+        run: npm run review:queue
+
+      - name: Build citation backlog
+        run: npm run citations:queue
+
+      - name: Upload content reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: content-reports
+          path: reports/*
+          if-no-files-found: error

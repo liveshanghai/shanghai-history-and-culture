@@ -1,0 +1,252 @@
+[
+  {
+    "id": "chinese-peasants-painting-village",
+    "name_zh": "中国农民画村",
+    "name_en": "Chinese Peasants' Painting Village",
+    "district": "jinshan",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农民画创作展示与乡村文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "bihai-jinsha",
+    "name_zh": "碧海金沙",
+    "name_en": "Bihai Jinsha Beach",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "人工沙滩、海岸休闲与水上活动空间",
+    "historical_names": []
+  },
+  {
+    "id": "haiwan-national-forest-park",
+    "name_zh": "上海海湾国家森林公园",
+    "name_en": "Shanghai Haiwan National Forest Park",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨海森林、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "shanghai-fish-lake",
+    "name_zh": "上海之鱼",
+    "name_en": "Shanghai Fish Lake",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "城市湖泊、公共绿地与文化设施环绕的开放空间",
+    "historical_names": []
+  },
+  {
+    "id": "qingxi-old-street",
+    "name_zh": "青溪老街",
+    "name_en": "Qingxi Old Street",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "沿河历史街巷、乡土建筑与当代文化生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "zhuanghang-old-street",
+    "name_zh": "庄行老街",
+    "name_en": "Zhuanghang Old Street",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史街巷、传统建筑与地方生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "huating-eastern-stone-seawall",
+    "name_zh": "华亭东石塘",
+    "name_en": "Huating Eastern Stone Seawall",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "linear",
+    "current_status": "历史海防工程遗存与滨海环境",
+    "historical_names": []
+  },
+  {
+    "id": "situan-town",
+    "name_zh": "四团镇",
+    "name_en": "Situan Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、农业与郊区城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "zhelin-town",
+    "name_zh": "柘林镇",
+    "name_en": "Zhelin Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "滨海聚落、历史海塘与社区生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "jinhui-town",
+    "name_zh": "金汇镇",
+    "name_en": "Jinhui Town",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "水乡环境、农业与城镇生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "fengpu-subdistrict",
+    "name_zh": "奉浦街道",
+    "name_en": "Fengpu Subdistrict",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "产业、居住与社区公共生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "nine-trees-future-art-center",
+    "name_zh": "九棵树（上海）未来艺术中心",
+    "name_en": "Nine Trees Future Art Centre",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "林地环境中的表演艺术与公共文化空间",
+    "historical_names": []
+  },
+  {
+    "id": "wufang-village",
+    "name_zh": "吴房村",
+    "name_en": "Wufang Village",
+    "district": "fengxian",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "乡村聚落、田园景观与艺术文化空间并存",
+    "historical_names": []
+  },
+  {
+    "id": "xisha-wetland-park",
+    "name_zh": "崇明西沙湿地公园",
+    "name_en": "Chongming Xisha Wetland Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "潮滩湿地、滩涂林地与生态游览空间",
+    "historical_names": []
+  },
+  {
+    "id": "mingzhu-lake-park",
+    "name_zh": "崇明明珠湖公园",
+    "name_en": "Chongming Mingzhu Lake Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "湖泊景观、森林生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "changxing-island-country-park",
+    "name_zh": "长兴岛郊野公园",
+    "name_en": "Changxing Island Country Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "岛屿郊野、生态与公共休闲空间",
+    "historical_names": []
+  },
+  {
+    "id": "yingzhou-park",
+    "name_zh": "瀛洲公园",
+    "name_en": "Yingzhou Park",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "滨江城市公园与社区公共生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-confucian-temple",
+    "name_zh": "崇明学宫",
+    "name_en": "Chongming Confucian Temple",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史文教建筑群与地方文化展示空间",
+    "historical_names": []
+  },
+  {
+    "id": "shouan-temple",
+    "name_zh": "寿安寺",
+    "name_en": "Shouan Temple",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与岛屿文化记忆空间",
+    "historical_names": []
+  },
+  {
+    "id": "chongming-hanshan-temple",
+    "name_zh": "崇明寒山寺",
+    "name_en": "Chongming Hanshan Temple",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "site",
+    "current_status": "历史宗教建筑与滨江文化景观",
+    "historical_names": []
+  },
+  {
+    "id": "baozhen-town",
+    "name_zh": "堡镇",
+    "name_en": "Baozhen Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "岛屿历史镇区、河道与社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "miaozhen-town",
+    "name_zh": "庙镇",
+    "name_en": "Miaozhen Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "传统聚落、田园与岛屿社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "xinhe-town",
+    "name_zh": "新河镇",
+    "name_en": "Xinhe Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "历史聚落、手工业传统与城镇生活并存",
+    "historical_names": []
+  },
+  {
+    "id": "shuxin-town",
+    "name_zh": "竖新镇",
+    "name_en": "Shuxin Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "农业、聚落与岛屿社区生活空间",
+    "historical_names": []
+  },
+  {
+    "id": "chenjia-town",
+    "name_zh": "陈家镇",
+    "name_en": "Chenjia Town",
+    "district": "chongming",
+    "coordinates": null,
+    "precision": "area",
+    "current_status": "东部岛屿聚落、生态与城镇发展空间并存",
+    "historical_names": []
+  }
+]
